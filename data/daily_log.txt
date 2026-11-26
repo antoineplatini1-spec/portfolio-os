@@ -24662,3 +24662,4 @@ Traceback (most recent call last):
 portfolio.ibkr_broker.IBKRConnectionError: Connexion IB Gateway 127.0.0.1:4002 échouée : 
 
 [2026-11-25 10:02] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-11-26 10:02] Marché US fermé (jour férié US, Thursday 26 Nov 2026) - pas de trading.
