@@ -122,3 +122,5 @@
 {"ts": "2026-10-20T15:01:22.087085+00:00", "ticker": "MA", "features": {"momentum": 62.0, "sector": -1.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 62.0, "sector": -3.0, "news": 0.0, "conviction": 0.0}, "total": 59.0}
 {"ts": "2026-10-21T15:01:48.114358+00:00", "ticker": "MPC", "features": {"momentum": 70.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 70.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 70.0}
 {"ts": "2026-10-21T15:01:49.170143+00:00", "ticker": "DDOG", "features": {"momentum": 65.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 65.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 65.0}
+{"ts": "2026-12-02T15:01:28.588923+00:00", "ticker": "SBUX", "features": {"momentum": 65.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 65.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 65.0}
+{"ts": "2026-12-02T15:01:38.833930+00:00", "ticker": "REGN", "features": {"momentum": 61.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 61.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 61.0}
