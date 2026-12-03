@@ -24927,3 +24927,98 @@ portfolio.ibkr_broker.IBKRConnectionError: Connexion IB Gateway 127.0.0.1:4002 �
 [2026-12-02 10:01]   [MOMENTUM] Vinci (DG.PA) 8.379× à 119.35€ | SL=111.00 | TPs=120.75 / 122.15 / 127.75 / 132.25 | investi=1000€
 [2026-12-02 10:01] [MOMENTUM] valeur=10145.82€  cash=2223.55€  positions=10  PnL=-475.60€
 [2026-12-02 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-03 10:00] ============================================================
+[2026-12-03 10:00] SCAN JOURNALIER - 2026-12-03
+[2026-12-03 10:00] ============================================================
+[2026-12-03 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-03 10:00]   Date     : 2026-12-03  [imap]
+[2026-12-03 10:00]   CAC 40   : NEUTRAL
+[2026-12-03 10:00]   Macro    : market_bullish
+[2026-12-03 10:00] ───────────────────────────────────────────────────────
+[2026-12-03 10:01] [LLM] Biais sectoriel : LLM sans résultat → algo (regex)
+[2026-12-03 10:01] [LLM] Trades momentum = LLM (1) : Axa:BUY
+[2026-12-03 10:01] [US] The Transcript «Holiday Season» → secteur {'Conso': -1, 'Finance': -1, 'REIT': 1} | idées: URBN, BJ, BURL, DLTR, FINV, XYF, LI, ZTO, CBRE
+[2026-12-03 10:01] ══════════════════════════════════════════════
+[2026-12-03 10:01]   AGENT MACRO — 2026-12-03
+[2026-12-03 10:01] ══════════════════════════════════════════════
+[2026-12-03 10:01]   Régime marché  : NEUTRAL
+[2026-12-03 10:01]   SPY vs EMA200  : +0.1%
+[2026-12-03 10:01]   VIX            : 19.8 (LOW)
+[2026-12-03 10:01]   Max trades/j   : 2
+[2026-12-03 10:01]   Seuil net min  : 20
+[2026-12-03 10:01]   Top secteurs   : Utilities, Industrie, Energie, ConsoBase, REIT
+[2026-12-03 10:01]   Secteurs auth. : TOUS (régime favorable)
+[2026-12-03 10:01]   Rationale      : Marché incertain (SPY +0.1% vs EMA200). Sélectivité accrue (2 trades/j max, net ≥ 20).
+[2026-12-03 10:01] ══════════════════════════════════════════════
+[2026-12-03 10:01] [SYNC IBKR] cash = 113973 | NLV = 126418 | positions = 2
+[2026-12-03 10:01] 2 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-03 10:01]   SBUX: 109.86
+[2026-12-03 10:01]   REGN: 989.98
+[2026-12-03 10:01] Screener en cours...
+[2026-12-03 10:01] [US] Univers screener enrichi de 9 idée(s) newsletters US : URBN, BJ, BURL, DLTR, FINV, XYF, LI, ZTO, CBRE
+[2026-12-03 10:01] Scores : max=67  mediane=0  (163 tickers)
+[2026-12-03 10:01] Contexte marche : NEUTRAL | seuil=50 | max_trades=2 | score_max=67
+[2026-12-03 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: REIT | pénalisés: Conso, Finance
+[2026-12-03 10:01] 2 candidats pre-filtres (score>=50, R>=1.2)
+[2026-12-03 10:01]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-03 10:01] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-03 10:01] Cash deployable cette semaine : 111694 EUR  (max trades/j : 2)
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   DÉBAT : BIIB
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   🟢 BULL [conviction=89 → effectif=81 (−8 annulés)] → ACHETER
+[2026-12-03 10:01]      • Score haussier fort (81/100)
+[2026-12-03 10:01]      • Croisement MACD haussier au-dessus de zéro — momentum fort
+[2026-12-03 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-03 10:01]      • Prix au-dessus EMA200 (220.23) — tendance long terme haussière
+[2026-12-03 10:01]      • Momentum 10j fort (+15.4%) — tendance confirmée
+[2026-12-03 10:01] 
+[2026-12-03 10:01]   🔴 BEAR [concern=44] → PRUDENCE
+[2026-12-03 10:01]      • SPY sous EMA50 — marché en correction
+[2026-12-03 10:01]      • RSI suracheté (73)
+[2026-12-03 10:01]      • Prix au-dessus BB supérieure (surachat)
+[2026-12-03 10:01]      • Score baissier modéré (29 pts)
+[2026-12-03 10:01]      • Régime de marché incertain
+[2026-12-03 10:01] 
+[2026-12-03 10:01]   ✅ ARBITRE → ACHETER  (net=+55)
+[2026-12-03 10:01]      Arguments haussiers l'emportent clairement (conviction=81, concern=44, net=+55)
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   [ACHAT] BIIB score=67 bull=89 bear=44 prix=290.23 investi=6320EUR SL=269.87 TP1=305.49
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   DÉBAT : LMT
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   🟢 BULL [conviction=65] → ACHETER
+[2026-12-03 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-03 10:01]      • Prix au-dessus EMA200 (542.78) — tendance long terme haussière
+[2026-12-03 10:01]      • Score haussier correct (65/100)
+[2026-12-03 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-03 10:01]      • Prix au-dessus EMA50 — soutien technique actif
+[2026-12-03 10:01] 
+[2026-12-03 10:01]   🔴 BEAR [concern=25] → OK
+[2026-12-03 10:01]      • SPY sous EMA50 — marché en correction
+[2026-12-03 10:01]      • Régime de marché incertain
+[2026-12-03 10:01]      • Volume faible (0.1× moyenne)
+[2026-12-03 10:01] 
+[2026-12-03 10:01]   ✅ ARBITRE → ACHETER  (net=+50)
+[2026-12-03 10:01]      Arguments haussiers l'emportent clairement (conviction=65, concern=25, net=+50)
+[2026-12-03 10:01] ────────────────────────────────────────────────────
+[2026-12-03 10:01]   [ACHAT] LMT score=55 bull=65 bear=25 prix=611.38 investi=6321EUR SL=580.36 TP1=634.64
+[2026-12-03 10:01] 2 debat(s) mene(s) → 2 achat(s) effectue(s).
+[2026-12-03 10:01] ----------------------------------------
+[2026-12-03 10:01] RESUME : valeur=126417.53 EUR  investi=25303.55 EUR  cash=101332.28 EUR  expo=19.8%  positions=4
+[2026-12-03 10:01] ----------------------------------------
+[2026-12-03 10:01] [MOMENTUM] 10 position(s) ouverte(s)...
+[2026-12-03 10:01]   [MOMENTUM] HO.PA: 256.70
+[2026-12-03 10:01]   [MOMENTUM] DSY.PA: 22.89
+[2026-12-03 10:01]   [MOMENTUM] ATE.PA: 87.00
+[2026-12-03 10:01]   [MOMENTUM] AM.PA: 328.80
+[2026-12-03 10:01]   [MOMENTUM] BN.PA: 68.08
+[2026-12-03 10:01]   [MOMENTUM] CAP.PA: 121.40
+[2026-12-03 10:01]   [MOMENTUM] OR.PA: 461.50
+[2026-12-03 10:01]   [MOMENTUM] ENGI.PA: 26.40
+[2026-12-03 10:01]   [MOMENTUM] SPIE.PA: 47.36
+[2026-12-03 10:02]   [MOMENTUM] DG.PA: 118.30
+[2026-12-03 10:02] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-03 10:02]   [MOMENTUM] Axa (CS.PA) 21.730× à 46.02€ | SL=44.86 | TPs=47.28 / 47.77 / 48.47 / 49.45 / 50.77 | investi=1000€
+[2026-12-03 10:02] [MOMENTUM] valeur=10264.82€  cash=2046.27€  positions=11  PnL=-356.59€
+[2026-12-03 10:02] [EMAIL] Envoye a antoine.platini@outlook.fr

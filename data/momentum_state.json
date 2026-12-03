@@ -1,5 +1,5 @@
 {
-  "cash": 2223.5475909617744,
+  "cash": 2046.2729693066217,
   "initial_cash": 10000.0,
   "start_date": "2026-07-09",
   "positions": {
@@ -7,7 +7,7 @@
       "ticker": "VK.PA",
       "entry_price": 18.723704923629757,
       "qty_total": 53.46164149044638,
-      "qty_remaining": 0.0,
+      "qty_remaining": 53.46164149044638,
       "sl": 17.51,
       "trailing_stop": false,
       "trailing_stop_price": 18.723704923629757,
@@ -117,7 +117,7 @@
       "ticker": "AI.PA",
       "entry_price": 173.11294244384763,
       "qty_total": 5.782352179269858,
-      "qty_remaining": 0.0,
+      "qty_remaining": 5.782352179269858,
       "sl": 160.8342022705078,
       "trailing_stop": true,
       "trailing_stop_price": 183.06499710083006,
@@ -289,10 +289,10 @@
       "ticker": "HO.PA",
       "entry_price": 239.03880305480953,
       "qty_total": 4.187604636601527,
-      "qty_remaining": 3.589375402801309,
+      "qty_remaining": 2.6370921326703494,
       "sl": 206.75,
       "trailing_stop": true,
-      "trailing_stop_price": 239.03880305480953,
+      "trailing_stop_price": 243.86501159667966,
       "entry_date": "2026-09-15",
       "fees_in": 0.0,
       "status": "partial",
@@ -313,14 +313,14 @@
         {
           "price": 254.8,
           "sell_pct": 0.14285714285714285,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-03"
         },
         {
           "price": 256.1,
           "sell_pct": 0.14285714285714285,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-03"
         },
         {
           "price": 259.4,
@@ -353,6 +353,18 @@
           "qty": 0.5982292338002182,
           "price": 244.1555939025879,
           "reason": "TP1"
+        },
+        {
+          "date": "2026-12-03",
+          "qty": 0.5127679146859013,
+          "price": 256.4433121948242,
+          "reason": "TP2"
+        },
+        {
+          "date": "2026-12-03",
+          "qty": 0.4395153554450582,
+          "price": 256.4433121948242,
+          "reason": "TP3"
         }
       ]
     },
@@ -778,17 +790,17 @@
     },
     "CS.PA": {
       "ticker": "CS.PA",
-      "entry_price": 43.49345076370239,
-      "qty_total": 23.014959319700335,
-      "qty_remaining": 23.014959319700335,
-      "sl": 42.27,
+      "entry_price": 46.06602045822143,
+      "qty_total": 21.72968253048546,
+      "qty_remaining": 21.72968253048546,
+      "sl": 44.86,
       "trailing_stop": false,
-      "trailing_stop_price": 43.49345076370239,
-      "entry_date": "2026-09-02",
+      "trailing_stop_price": 46.06602045822143,
+      "entry_date": "2026-12-03",
       "fees_in": 0.0,
-      "status": "closed",
-      "close_price": 44.90005469512939,
-      "close_date": "2026-09-17",
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
       "entry_score": 0,
       "entry_atr": 0.0,
       "fees_out": 0.0,
@@ -796,14 +808,32 @@
       "adopted": false,
       "tp_levels": [
         {
-          "price": 45.57,
-          "sell_pct": 0.5,
+          "price": 47.28,
+          "sell_pct": 0.2,
           "hit": false,
           "hit_date": ""
         },
         {
-          "price": 48.7,
-          "sell_pct": 0.5,
+          "price": 47.77,
+          "sell_pct": 0.2,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 48.47,
+          "sell_pct": 0.2,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 49.45,
+          "sell_pct": 0.2,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 50.77,
+          "sell_pct": 0.2,
           "hit": false,
           "hit_date": ""
         }
@@ -877,13 +907,13 @@
       "ticker": "AM.PA",
       "entry_price": 283.68339389038084,
       "qty_total": 3.5285815862270744,
-      "qty_remaining": 3.5285815862270744,
+      "qty_remaining": 1.7642907931135372,
       "sl": 260.6,
-      "trailing_stop": false,
-      "trailing_stop_price": 283.68339389038084,
+      "trailing_stop": true,
+      "trailing_stop_price": 312.3599884033203,
       "entry_date": "2026-09-14",
       "fees_in": 0.0,
-      "status": "open",
+      "status": "partial",
       "close_price": 0.0,
       "close_date": "",
       "entry_score": 0,
@@ -895,8 +925,8 @@
         {
           "price": 320.4,
           "sell_pct": 0.5,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-03"
         },
         {
           "price": 353.4,
@@ -905,7 +935,14 @@
           "hit_date": ""
         }
       ],
-      "partial_fills": []
+      "partial_fills": [
+        {
+          "date": "2026-12-03",
+          "qty": 1.7642907931135372,
+          "price": 328.47118780517576,
+          "reason": "TP1"
+        }
+      ]
     },
     "ORA.PA": {
       "ticker": "ORA.PA",
@@ -1014,7 +1051,7 @@
       "ticker": "TEP.PA",
       "entry_price": 72.13205755615233,
       "qty_total": 13.877324922012043,
-      "qty_remaining": 0.0,
+      "qty_remaining": 13.877324922012043,
       "sl": 67.42,
       "trailing_stop": true,
       "trailing_stop_price": 74.11899681091309,
@@ -1129,7 +1166,7 @@
       "qty_remaining": 0.6520605215958831,
       "sl": 364.75,
       "trailing_stop": true,
-      "trailing_stop_price": 431.20499420166016,
+      "trailing_stop_price": 438.42499999999995,
       "entry_date": "2026-10-12",
       "fees_in": 0.0,
       "status": "partial",
@@ -1176,7 +1213,7 @@
       "qty_remaining": 19.05850987395541,
       "sl": 21.19,
       "trailing_stop": true,
-      "trailing_stop_price": 24.91849956512451,
+      "trailing_stop_price": 25.07999963760376,
       "entry_date": "2026-10-15",
       "fees_in": 0.0,
       "status": "partial",
@@ -1580,27 +1617,29 @@
     "LR.PA": 141.5500030517578,
     "PUB.PA": 97.0199966430664,
     "ML.PA": 33.880001068115234,
-    "HO.PA": 244.39999389648438,
+    "HO.PA": 256.70001220703125,
     "URW.PA": 96.31999969482422,
     "SAF.PA": 312.29998779296875,
     "KER.PA": 264.8500061035156,
     "EN.PA": 43.209999084472656,
     "RNO.PA": 28.309999465942383,
     "RI.PA": 64.05999755859375,
-    "DSY.PA": 23.010000228881836,
+    "DSY.PA": 22.889999389648438,
     "SOI.PA": 136.6999969482422,
     "NEX.PA": 119.5,
-    "ATE.PA": 81.19999694824219,
+    "ATE.PA": 87.0,
     "CS.PA": 44.94499969482422,
     "ERF.PA": 72.9000015258789,
     "TTE.PA": 78.27999877929688,
-    "AM.PA": 314.3999938964844,
+    "AM.PA": 328.79998779296875,
     "ORA.PA": 14.130000114440918,
-    "BN.PA": 68.5199966430664,
+    "BN.PA": 68.08000183105469,
     "FR.PA": 13.359999656677246,
     "TEP.PA": 65.04000091552734,
-    "CAP.PA": 120.5,
-    "OR.PA": 453.8999938964844,
-    "ENGI.PA": 26.229999542236328
+    "CAP.PA": 121.4000015258789,
+    "OR.PA": 461.5,
+    "ENGI.PA": 26.399999618530273,
+    "SPIE.PA": 47.36000061035156,
+    "DG.PA": 118.30000305175781
   }
 }
