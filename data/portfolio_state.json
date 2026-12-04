@@ -1,5 +1,5 @@
 {
-  "cash": 101332.28000000001,
+  "cash": 102988.27,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
@@ -90,13 +90,13 @@
       "ticker": "BIIB",
       "entry_price": 290.37749999965536,
       "qty_total": 21.765365000000003,
-      "qty_remaining": 21.765365000000003,
+      "qty_remaining": 16.324024,
       "sl": 269.86620000000005,
       "trailing_stop": false,
       "trailing_stop_price": 290.37749999965536,
       "entry_date": "2026-12-03",
       "fees_in": 0.0,
-      "status": "open",
+      "status": "partial",
       "close_price": 0.0,
       "close_date": "",
       "entry_score": 67,
@@ -108,8 +108,8 @@
         {
           "price": 305.4941,
           "sell_pct": 0.25,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-03"
         },
         {
           "price": 320.76320000000004,
@@ -124,7 +124,14 @@
           "hit_date": ""
         }
       ],
-      "partial_fills": []
+      "partial_fills": [
+        {
+          "date": "2026-12-03",
+          "qty": 5.441341000000001,
+          "price": 305.62,
+          "reason": "TP"
+        }
+      ]
     },
     "LMT": {
       "ticker": "LMT",
@@ -169,8 +176,10 @@
   },
   "history": [],
   "last_prices": {
-    "SBUX": 109.86499786376953,
-    "REGN": 989.97998046875
+    "SBUX": 110.7249984741211,
+    "REGN": 1015.7999877929688,
+    "BIIB": 299.5199890136719,
+    "LMT": 625.2775268554688
   },
-  "peak_value": 126655.88
+  "peak_value": 127107.8
 }

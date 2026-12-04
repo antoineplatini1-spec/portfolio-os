@@ -25022,3 +25022,167 @@ portfolio.ibkr_broker.IBKRConnectionError: Connexion IB Gateway 127.0.0.1:4002 �
 [2026-12-03 10:02]   [MOMENTUM] Axa (CS.PA) 21.730× à 46.02€ | SL=44.86 | TPs=47.28 / 47.77 / 48.47 / 49.45 / 50.77 | investi=1000€
 [2026-12-03 10:02] [MOMENTUM] valeur=10264.82€  cash=2046.27€  positions=11  PnL=-356.59€
 [2026-12-03 10:02] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-04 10:00] ============================================================
+[2026-12-04 10:00] SCAN JOURNALIER - 2026-12-04
+[2026-12-04 10:00] ============================================================
+[2026-12-04 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-04 10:00]   Date     : 2026-12-04  [imap]
+[2026-12-04 10:00]   CAC 40   : NEUTRAL
+[2026-12-04 10:00]   Valeurs  :
+[2026-12-04 10:00]     ✅ Dassault Aviation (Industrie) → BUY
+[2026-12-04 10:00]     ✅ Airbus (Industrie) → BUY
+[2026-12-04 10:00]   Macro    : market_caution
+[2026-12-04 10:00]   Secteurs : Industrie:+2
+[2026-12-04 10:00] ───────────────────────────────────────────────────────
+[2026-12-04 10:00] [LLM] Biais sectoriel = LLM : Semi:-2, Industrie:+2, ConsoBase:+1
+[2026-12-04 10:00] [LLM] Trades momentum = LLM (3) : Essilorluxottica:BUY, Dassault Aviation:BUY, Airbus:BUY
+[2026-12-04 10:00] [US] The Transcript : aucun email récent
+[2026-12-04 10:00] ══════════════════════════════════════════════
+[2026-12-04 10:00]   AGENT MACRO — 2026-12-04
+[2026-12-04 10:00] ══════════════════════════════════════════════
+[2026-12-04 10:00]   Régime marché  : NEUTRAL
+[2026-12-04 10:00]   SPY vs EMA200  : -0.5%
+[2026-12-04 10:00]   VIX            : 20.0 (MEDIUM)
+[2026-12-04 10:00]   Max trades/j   : 2
+[2026-12-04 10:00]   Seuil net min  : 20
+[2026-12-04 10:00]   Top secteurs   : Industrie, ConsoBase, Utilities, Conso
+[2026-12-04 10:00]   Secteurs auth. : TOUS (régime favorable)
+[2026-12-04 10:00]   Rationale      : Marché incertain (SPY -0.5% vs EMA200). Sélectivité accrue (2 trades/j max, net ≥ 20).
+[2026-12-04 10:00] ══════════════════════════════════════════════
+[2026-12-04 10:00] [SYNC IBKR] cash = 102988 | NLV = 126973 | positions = 4
+[2026-12-04 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-04 10:00]   SBUX: 110.72
+[2026-12-04 10:00]   REGN: 1015.80
+[2026-12-04 10:00]   BIIB: 299.52
+[2026-12-04 10:00]   LMT: 625.28
+[2026-12-04 10:00] Screener en cours...
+[2026-12-04 10:01] Scores : max=63  mediane=0  (156 tickers)
+[2026-12-04 10:01] Contexte marche : NEUTRAL | seuil=50 | max_trades=2 | score_max=63
+[2026-12-04 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Industrie, ConsoBase | pénalisés: Semi
+[2026-12-04 10:01] 7 candidats pre-filtres (score>=50, R>=1.2)
+[2026-12-04 10:01]   [SEC 8-K] DIS (2026-12-03) ⚠MATÉRIEL : Départ / nomination d'un dirigeant, Autre événement matériel, États financiers & annexes
+[2026-12-04 10:01] [LLM news] DIS: neutral 0.30 — Départ / nomination d'un dirigeant
+[2026-12-04 10:01] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-04 10:01] Cash deployable cette semaine : 100929 EUR  (max trades/j : 2)
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   DÉBAT : PG
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   🟢 BULL [conviction=84 → effectif=78 (−6 annulés)] → ACHETER
+[2026-12-04 10:01]      • Score haussier fort (81/100)
+[2026-12-04 10:01]      • Croisement MACD haussier au-dessus de zéro — momentum fort
+[2026-12-04 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-04 10:01]      • Prix au-dessus EMA200 (150.33) — tendance long terme haussière
+[2026-12-04 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🔴 BEAR [concern=54] → ÉVITER
+[2026-12-04 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01]      • Prix au-dessus BB supérieure (surachat)
+[2026-12-04 10:01]      • Score baissier modéré (36 pts)
+[2026-12-04 10:01]      • Régime de marché incertain
+[2026-12-04 10:01]      • ↩ 'EMA50' annulé : Soutien EMA50 fragile quand le prix est déjà sous EMA200 — résistance structurelle plus haute
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-04 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   DÉBAT : HD
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   🟢 BULL [conviction=89 → effectif=75 (−14 annulés)] → ACHETER
+[2026-12-04 10:01]      • Score haussier fort (71/100)
+[2026-12-04 10:01]      • Croisement MACD haussier au-dessus de zéro — momentum fort
+[2026-12-04 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-04 10:01]      • Prix au-dessus EMA200 (320.16) — tendance long terme haussière
+[2026-12-04 10:01]      • Momentum 10j fort (+8.1%) — tendance confirmée
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🔴 BEAR [concern=46] → PRUDENCE
+[2026-12-04 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01]      • Score baissier modéré (30 pts)
+[2026-12-04 10:01]      • Régime de marché incertain
+[2026-12-04 10:01]      • ↩ 'Momentum 10j fort' annulé : Rebond technique court terme dans tendance baissière = dead cat bounce potentiel
+[2026-12-04 10:01]      • ↩ 'EMA50' annulé : Soutien EMA50 fragile quand le prix est déjà sous EMA200 — résistance structurelle plus haute
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-04 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   DÉBAT : DIS
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   🟢 BULL [conviction=77 → effectif=63 (−14 annulés)] → ACHETER
+[2026-12-04 10:01]      • Score haussier fort (71/100)
+[2026-12-04 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-04 10:01]      • Prix au-dessus EMA200 (106.55) — tendance long terme haussière
+[2026-12-04 10:01]      • Momentum 10j fort (+8.8%) — tendance confirmée
+[2026-12-04 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🔴 BEAR [concern=54] → ÉVITER
+[2026-12-04 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01]      • RSI suracheté (72)
+[2026-12-04 10:01]      • Score baissier modéré (38 pts)
+[2026-12-04 10:01]      • Régime de marché incertain
+[2026-12-04 10:01]      • ↩ 'Momentum 10j fort' annulé : Rebond technique court terme dans tendance baissière = dead cat bounce potentiel
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-04 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   DÉBAT : LOW
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   🟢 BULL [conviction=62 → effectif=48 (−14 annulés)] → ACHETER
+[2026-12-04 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-04 10:01]      • Prix au-dessus EMA200 (208.65) — tendance long terme haussière
+[2026-12-04 10:01]      • Score haussier correct (66/100)
+[2026-12-04 10:01]      • Momentum 10j fort (+10.6%) — tendance confirmée
+[2026-12-04 10:01]      • Prix au-dessus EMA50 — soutien technique actif
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🔴 BEAR [concern=46] → PRUDENCE
+[2026-12-04 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01]      • Score baissier modéré (30 pts)
+[2026-12-04 10:01]      • Régime de marché incertain
+[2026-12-04 10:01]      • ↩ 'Momentum 10j fort' annulé : Rebond technique court terme dans tendance baissière = dead cat bounce potentiel
+[2026-12-04 10:01]      • ↩ 'EMA50' annulé : Soutien EMA50 fragile quand le prix est déjà sous EMA200 — résistance structurelle plus haute
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-04 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   DÉBAT : EL
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01]   🟢 BULL [conviction=70 → effectif=56 (−14 annulés)] → ACHETER
+[2026-12-04 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-04 10:01]      • Prix au-dessus EMA200 (94.10) — tendance long terme haussière
+[2026-12-04 10:01]      • Score haussier correct (63/100)
+[2026-12-04 10:01]      • Momentum 10j fort (+14.5%) — tendance confirmée
+[2026-12-04 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🔴 BEAR [concern=56] → ÉVITER
+[2026-12-04 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01]      • Stoch RSI suracheté (97) — retournement baissier possible
+[2026-12-04 10:01]      • Score baissier modéré (30 pts)
+[2026-12-04 10:01]      • Régime de marché incertain
+[2026-12-04 10:01]      • ↩ 'Momentum 10j fort' annulé : Rebond technique court terme dans tendance baissière = dead cat bounce potentiel
+[2026-12-04 10:01] 
+[2026-12-04 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-04 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-04 10:01] ────────────────────────────────────────────────────
+[2026-12-04 10:01] 5 debat(s) mene(s) → 0 achat(s) effectue(s).
+[2026-12-04 10:01] Aucune nouvelle position ouverte.
+[2026-12-04 10:01] ----------------------------------------
+[2026-12-04 10:01] RESUME : valeur=126973.14 EUR  investi=23723.50 EUR  cash=102988.27 EUR  expo=18.9%  positions=4
+[2026-12-04 10:01] ----------------------------------------
+[2026-12-04 10:01] [MOMENTUM] 11 position(s) ouverte(s)...
+[2026-12-04 10:01]   [MOMENTUM] HO.PA: 262.10
+[2026-12-04 10:01]   [MOMENTUM] DSY.PA: 23.27
+[2026-12-04 10:01]   [MOMENTUM] ATE.PA: 89.70
+[2026-12-04 10:01]   [MOMENTUM] CS.PA: 46.43
+[2026-12-04 10:01]   [MOMENTUM] AM.PA: 328.20
+[2026-12-04 10:01]   [MOMENTUM] BN.PA: 69.40
+[2026-12-04 10:01]   [MOMENTUM] CAP.PA: 127.05
+[2026-12-04 10:01]   [MOMENTUM] OR.PA: 465.05
+[2026-12-04 10:01]   [MOMENTUM] ENGI.PA: 26.45
+[2026-12-04 10:01]   [MOMENTUM] SPIE.PA: 47.80
+[2026-12-04 10:01]   [MOMENTUM] DG.PA: 118.60
+[2026-12-04 10:01] [MOMENTUM] 3 signal(s) newsletter...
+[2026-12-04 10:01]   [MOMENTUM] Essilorluxottica (EL.PA) 5.799× à 172.45€ | SL=149.95 | TPs=193.80 / 205.00 | investi=1000€
+[2026-12-04 10:01]   [MOMENTUM] Airbus (AIR.PA) 4.920× à 203.25€ | SL=183.84 | TPs=215.40 / 220.00 | investi=1000€
+[2026-12-04 10:01] [MOMENTUM] valeur=10377.62€  cash=389.50€  positions=13  PnL=-243.80€
+[2026-12-04 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
