@@ -25186,3 +25186,64 @@ portfolio.ibkr_broker.IBKRConnectionError: Connexion IB Gateway 127.0.0.1:4002 �
 [2026-12-04 10:01]   [MOMENTUM] Airbus (AIR.PA) 4.920× à 203.25€ | SL=183.84 | TPs=215.40 / 220.00 | investi=1000€
 [2026-12-04 10:01] [MOMENTUM] valeur=10377.62€  cash=389.50€  positions=13  PnL=-243.80€
 [2026-12-04 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-07 10:00] ============================================================
+[2026-12-07 10:00] SCAN JOURNALIER - 2026-12-07
+[2026-12-07 10:00] ============================================================
+[2026-12-07 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-07 10:00]   Date     : 2026-12-07  [imap]
+[2026-12-07 10:00]   CAC 40   : NEUTRAL
+[2026-12-07 10:00]   Macro    : tech_pressure
+[2026-12-07 10:00]   Secteurs : Tech:-1
+[2026-12-07 10:00] ───────────────────────────────────────────────────────
+[2026-12-07 10:00] [LLM] Biais sectoriel = LLM : Tech:-2, ConsoBase:+1
+[2026-12-07 10:00] [LLM] Trades momentum : LLM sans résultat → algo (regex)
+[2026-12-07 10:00] [US] The Transcript «Farewell to the Oracle» → secteur — | idées: —
+[2026-12-07 10:00] ══════════════════════════════════════════════
+[2026-12-07 10:00]   AGENT MACRO — 2026-12-07
+[2026-12-07 10:00] ══════════════════════════════════════════════
+[2026-12-07 10:00]   Régime marché  : BEAR
+[2026-12-07 10:00]   SPY vs EMA200  : -1.7%
+[2026-12-07 10:00]   VIX            : 22.7 (MEDIUM)
+[2026-12-07 10:00]   Max trades/j   : 1
+[2026-12-07 10:00]   Seuil net min  : 30
+[2026-12-07 10:00]   Top secteurs   : ConsoBase, Industrie, Energie, Utilities, REIT, Santé, Materiaux
+[2026-12-07 10:00]   Secteurs auth. : ConsoBase, Industrie, Energie, Utilities, REIT, Santé, Materiaux
+[2026-12-07 10:00]   Rationale      : Marché baissier (SPY -1.7% vs EMA200). Restriction aux secteurs résilients : ConsoBase, Industrie, Energie, Utilities, REIT, Santé, Materiaux.
+[2026-12-07 10:00] ══════════════════════════════════════════════
+[2026-12-07 10:00] [SYNC IBKR] cash = 102988 | NLV = 127031 | positions = 4
+[2026-12-07 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-07 10:00]   SBUX: 110.74
+[2026-12-07 10:00]   REGN: 1029.37
+[2026-12-07 10:00]   BIIB: 298.22
+[2026-12-07 10:00]   LMT: 624.49
+[2026-12-07 10:00] Screener en cours...
+[2026-12-07 10:00] Scores : max=56  mediane=0  (156 tickers)
+[2026-12-07 10:00] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=56
+[2026-12-07 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: ConsoBase | pénalisés: Tech
+[2026-12-07 10:00] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : ConsoBase, Industrie, Energie, Utilities, REIT, Santé, Materiaux)
+[2026-12-07 10:00] ERREUR CRITIQUE : Traceback (most recent call last):
+  File "/root/portfolio-os/.venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ticker'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/portfolio-os/daily_auto.py", line 2048, in <module>
+    run()
+  File "/root/portfolio-os/daily_auto.py", line 793, in run
+    candidates["ticker"].apply(lambda t: SECTOR_MAP.get(t, "Other") not in ("ETF", "Macro"))
+    ~~~~~~~~~~^^^^^^^^^^
+  File "/root/portfolio-os/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/portfolio-os/.venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ticker'
+
+[2026-12-07 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
