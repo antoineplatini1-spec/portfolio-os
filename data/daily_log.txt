@@ -25247,3 +25247,62 @@ Traceback (most recent call last):
 KeyError: 'ticker'
 
 [2026-12-07 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-07 10:22] ============================================================
+[2026-12-07 10:22] SCAN JOURNALIER - 2026-12-07
+[2026-12-07 10:22] ============================================================
+[2026-12-07 10:22] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-07 10:22]   Date     : 2026-12-07  [imap]
+[2026-12-07 10:22]   CAC 40   : NEUTRAL
+[2026-12-07 10:22]   Macro    : tech_pressure
+[2026-12-07 10:22]   Secteurs : Tech:-1
+[2026-12-07 10:22] ───────────────────────────────────────────────────────
+[2026-12-07 10:22] [LLM] Biais sectoriel = LLM : Tech:-2, ConsoBase:+1
+[2026-12-07 10:22] [LLM] Trades momentum : LLM sans résultat → algo (regex)
+[2026-12-07 10:22] [US] The Transcript «Farewell to the Oracle» → secteur — | idées: —
+[2026-12-07 10:22] ══════════════════════════════════════════════
+[2026-12-07 10:22]   AGENT MACRO — 2026-12-07
+[2026-12-07 10:22] ══════════════════════════════════════════════
+[2026-12-07 10:22]   Régime marché  : BEAR
+[2026-12-07 10:22]   SPY vs EMA200  : -1.6%
+[2026-12-07 10:22]   VIX            : 22.7 (MEDIUM)
+[2026-12-07 10:22]   Max trades/j   : 1
+[2026-12-07 10:22]   Seuil net min  : 30
+[2026-12-07 10:22]   Top secteurs   : ConsoBase, Industrie, Energie, Utilities, REIT
+[2026-12-07 10:22]   Secteurs auth. : ConsoBase, Industrie, Energie, Utilities, REIT
+[2026-12-07 10:22]   Rationale      : Marché baissier (SPY -1.6% vs EMA200). Restriction aux secteurs résilients : ConsoBase, Industrie, Energie, Utilities, REIT.
+[2026-12-07 10:22] ══════════════════════════════════════════════
+[2026-12-07 10:22] [SYNC IBKR] cash = 102988 | NLV = 126932 | positions = 4
+[2026-12-07 10:22] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-07 10:22]   SBUX: 110.29
+[2026-12-07 10:22]   REGN: 1028.15
+[2026-12-07 10:22]   BIIB: 295.27
+[2026-12-07 10:22]   LMT: 621.28
+[2026-12-07 10:22] Screener en cours...
+[2026-12-07 10:22] Scores : max=56  mediane=0  (156 tickers)
+[2026-12-07 10:22] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=56
+[2026-12-07 10:22] Bonus sectoriel appliqué (±3pts/unité) — favorisés: ConsoBase | pénalisés: Tech
+[2026-12-07 10:22] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : ConsoBase, Industrie, Energie, Utilities, REIT)
+[2026-12-07 10:22] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-07 10:22]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-07 10:22] Cash deployable cette semaine : 100929 EUR  (max trades/j : 1)
+[2026-12-07 10:22] Aucun signal suffisant aujourd'hui.
+[2026-12-07 10:22] ----------------------------------------
+[2026-12-07 10:22] RESUME : valeur=126932.46 EUR  investi=23723.50 EUR  cash=102988.27 EUR  expo=18.9%  positions=4
+[2026-12-07 10:22] ----------------------------------------
+[2026-12-07 10:22] [MOMENTUM] 13 position(s) ouverte(s)...
+[2026-12-07 10:22]   [MOMENTUM] AIR.PA: 198.46
+[2026-12-07 10:22]   [MOMENTUM] HO.PA: 262.30
+[2026-12-07 10:22]   [MOMENTUM] DSY.PA: 23.65
+[2026-12-07 10:22]   [MOMENTUM] ATE.PA: 91.95
+[2026-12-07 10:22]   [MOMENTUM] CS.PA: 47.46
+[2026-12-07 10:22]   [MOMENTUM] AM.PA: 327.20
+[2026-12-07 10:22]   [MOMENTUM] BN.PA: 69.12
+[2026-12-07 10:22]   [MOMENTUM] CAP.PA: 127.85
+[2026-12-07 10:22]   [MOMENTUM] OR.PA: 469.20
+[2026-12-07 10:22]   [MOMENTUM] ENGI.PA: 26.64
+[2026-12-07 10:22]   [MOMENTUM] SPIE.PA: 47.92
+[2026-12-07 10:22]   [MOMENTUM] DG.PA: 118.85
+[2026-12-07 10:22]   [MOMENTUM] EL.PA: 172.75
+[2026-12-07 10:22] [MOMENTUM] Newsletter fraîche mais aucun signal exploitable.
+[2026-12-07 10:22] [MOMENTUM] valeur=10463.71€  cash=862.58€  positions=13  PnL=-157.71€
+[2026-12-07 10:23] [EMAIL] Envoye a antoine.platini@outlook.fr
