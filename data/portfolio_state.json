@@ -1,5 +1,5 @@
 {
-  "cash": 102988.27,
+  "cash": 110744.89,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
@@ -16,9 +16,9 @@
       "trailing_stop_price": 111.36799998100135,
       "entry_date": "2026-12-02",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 107.45000150845813,
+      "close_date": "2026-12-09",
       "entry_score": 65,
       "entry_atr": 2.7314,
       "fees_out": 0.0,
@@ -50,13 +50,13 @@
       "ticker": "REGN",
       "entry_price": 1010.4544999830047,
       "qty_total": 6.266417000000001,
-      "qty_remaining": 6.266417000000001,
+      "qty_remaining": 4.699815,
       "sl": 951.0562,
       "trailing_stop": false,
       "trailing_stop_price": 1010.4544999830047,
       "entry_date": "2026-12-02",
       "fees_in": 0.0,
-      "status": "open",
+      "status": "partial",
       "close_price": 0.0,
       "close_date": "",
       "entry_score": 61,
@@ -68,8 +68,8 @@
         {
           "price": 1054.59285,
           "sell_pct": 0.25,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-08"
         },
         {
           "price": 1098.9657,
@@ -84,7 +84,14 @@
           "hit_date": ""
         }
       ],
-      "partial_fills": []
+      "partial_fills": [
+        {
+          "date": "2026-12-08",
+          "qty": 1.5666020000000005,
+          "price": 1054.84,
+          "reason": "TP"
+        }
+      ]
     },
     "BIIB": {
       "ticker": "BIIB",
@@ -174,12 +181,25 @@
       "partial_fills": []
     }
   },
-  "history": [],
+  "history": [
+    {
+      "ticker": "SBUX",
+      "entry_price": 111.36799998100135,
+      "close_price": 107.45000150845813,
+      "qty": 56.846125,
+      "pnl": -222.73,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-02",
+      "close_date": "2026-12-09",
+      "pnl_source": "ibkr_realized"
+    }
+  ],
   "last_prices": {
-    "SBUX": 107.7300033569336,
-    "REGN": 1038.9000244140625,
-    "BIIB": 294.9800109863281,
-    "LMT": 617.3132934570312
+    "SBUX": 108.55000305175781,
+    "REGN": 1060.380126953125,
+    "BIIB": 301.6000061035156,
+    "LMT": 625.1699829101562
   },
-  "peak_value": 127107.8
+  "peak_value": 127199.03
 }
