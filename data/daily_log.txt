@@ -25421,3 +25421,62 @@ KeyError: 'ticker'
 [2026-12-09 10:00] [MOMENTUM] Newsletter fraîche mais aucun signal exploitable.
 [2026-12-09 10:00] [MOMENTUM] valeur=10498.77€  cash=1196.70€  positions=13  PnL=-122.64€
 [2026-12-09 10:00] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-10 10:00] ============================================================
+[2026-12-10 10:00] SCAN JOURNALIER - 2026-12-10
+[2026-12-10 10:00] ============================================================
+[2026-12-10 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-10 10:00]   Date     : 2026-12-10  [imap]
+[2026-12-10 10:00]   CAC 40   : NEUTRAL
+[2026-12-10 10:00] ───────────────────────────────────────────────────────
+[2026-12-10 10:00] [LLM] Biais sectoriel = LLM : Macro:+0
+[2026-12-10 10:00] [LLM] Trades momentum : LLM sans résultat → algo (regex)
+[2026-12-10 10:00] [US] The Transcript «Catalyst Watch» → secteur — | idées: —
+[2026-12-10 10:00] ══════════════════════════════════════════════
+[2026-12-10 10:00]   AGENT MACRO — 2026-12-10
+[2026-12-10 10:00] ══════════════════════════════════════════════
+[2026-12-10 10:00]   Régime marché  : BEAR
+[2026-12-10 10:00]   SPY vs EMA200  : -2.0%
+[2026-12-10 10:00]   VIX            : 20.4 (MEDIUM)
+[2026-12-10 10:00]   Max trades/j   : 1
+[2026-12-10 10:00]   Seuil net min  : 30
+[2026-12-10 10:00]   Top secteurs   : Macro, Utilities, ConsoBase, REIT, Energie
+[2026-12-10 10:00]   Secteurs auth. : Macro, Utilities, ConsoBase, REIT, Energie
+[2026-12-10 10:00]   Rationale      : Marché baissier (SPY -2.0% vs EMA200). Restriction aux secteurs résilients : Macro, Utilities, ConsoBase, REIT, Energie.
+[2026-12-10 10:00] ══════════════════════════════════════════════
+[2026-12-10 10:00] [SYNC IBKR] cash = 110745 | NLV = 126898 | positions = 3
+[2026-12-10 10:00] 3 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-10 10:00]   REGN: 1040.31
+[2026-12-10 10:00]   BIIB: 299.30
+[2026-12-10 10:00]   LMT: 619.14
+[2026-12-10 10:00] Screener en cours...
+[2026-12-10 10:00] Scores : max=49  mediane=0  (156 tickers)
+[2026-12-10 10:00] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=49
+[2026-12-10 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: — | pénalisés: —
+[2026-12-10 10:00] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : Macro, Utilities, ConsoBase, REIT, Energie)
+[2026-12-10 10:00] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-10 10:00]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-10 10:00] [NEWSLETTER US] 2 instrument(s) US recommandé(s)
+[2026-12-10 10:01]   [NEWSLETTER US] Achat NEWSLETTER 33.2230 PLTR @ 190.95 SL 175.59 (SL plafonné -8%) TP 212.14, 230.00 [bracket IBKR]
+[2026-12-10 10:01]   [NEWSLETTER US] Achat NEWSLETTER 22.5910 GOOGL @ 280.82 SL 261.00 TP 320.00, 337.00, 360.00 [bracket IBKR]
+[2026-12-10 10:01] Cash deployable cette semaine : 96096 EUR  (max trades/j : 1)
+[2026-12-10 10:01] Aucun signal suffisant aujourd'hui.
+[2026-12-10 10:01] ----------------------------------------
+[2026-12-10 10:01] RESUME : valeur=126898.50 EUR  investi=28497.85 EUR  cash=98056.72 EUR  expo=22.7%  positions=5
+[2026-12-10 10:01] ----------------------------------------
+[2026-12-10 10:01] [MOMENTUM] 13 position(s) ouverte(s)...
+[2026-12-10 10:01]   [MOMENTUM] AIR.PA: 201.95
+[2026-12-10 10:01]   [MOMENTUM] HO.PA: 272.60
+[2026-12-10 10:01]   [MOMENTUM] DSY.PA: 23.06
+[2026-12-10 10:01]   [MOMENTUM] ATE.PA: 90.45
+[2026-12-10 10:01]   [MOMENTUM] CS.PA: 47.21
+[2026-12-10 10:01]   [MOMENTUM] AM.PA: 349.20
+[2026-12-10 10:01]   [MOMENTUM] BN.PA: 67.60
+[2026-12-10 10:01]   [MOMENTUM] CAP.PA: 126.75
+[2026-12-10 10:01]   [MOMENTUM] OR.PA: 460.05
+[2026-12-10 10:01]   [MOMENTUM] ENGI.PA: 26.31
+[2026-12-10 10:01]   [MOMENTUM] SPIE.PA: 47.90
+[2026-12-10 10:01]   [MOMENTUM] DG.PA: 119.00
+[2026-12-10 10:01]   [MOMENTUM] EL.PA: 172.25
+[2026-12-10 10:01] [MOMENTUM] Newsletter fraîche mais aucun signal exploitable.
+[2026-12-10 10:01] [MOMENTUM] valeur=10465.28€  cash=1938.07€  positions=12  PnL=-156.14€
+[2026-12-10 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
