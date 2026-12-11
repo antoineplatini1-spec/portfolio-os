@@ -25480,3 +25480,74 @@ KeyError: 'ticker'
 [2026-12-10 10:01] [MOMENTUM] Newsletter fraîche mais aucun signal exploitable.
 [2026-12-10 10:01] [MOMENTUM] valeur=10465.28€  cash=1938.07€  positions=12  PnL=-156.14€
 [2026-12-10 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-11 10:00] ============================================================
+[2026-12-11 10:00] SCAN JOURNALIER - 2026-12-11
+[2026-12-11 10:00] ============================================================
+[2026-12-11 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-11 10:00]   Date     : 2026-12-11  [imap]
+[2026-12-11 10:00]   CAC 40   : NEUTRAL
+[2026-12-11 10:00]   Valeurs  :
+[2026-12-11 10:00]     ⚠️ Stmicroelectronics (Semi) → CAUTION
+[2026-12-11 10:00]     ⚠️ Ses (Tech) → CAUTION
+[2026-12-11 10:00]     ✅ Bnp (Finance) → BUY
+[2026-12-11 10:00]     ⚠️ Totalenergies (Energie) → CAUTION
+[2026-12-11 10:00]     ⚠️ Schneider (Industrie) → CAUTION
+[2026-12-11 10:00]     ⚠️ Renault (Conso) → CAUTION
+[2026-12-11 10:00]     ⚠️ Stellantis (Conso) → CAUTION
+[2026-12-11 10:00]     ⚠️ Hermès (Conso) → CAUTION
+[2026-12-11 10:00]     ⚠️ Danone (ConsoBase) → CAUTION
+[2026-12-11 10:00]     ⚠️ Arcelormittal (Materiaux) → CAUTION
+[2026-12-11 10:00]   Macro    : market_caution
+[2026-12-11 10:00]   Secteurs : Conso:-3, Semi:-1, Tech:-1, Finance:+1, Energie:-1, Industrie:-1
+[2026-12-11 10:00] ───────────────────────────────────────────────────────
+[2026-12-11 10:00] [LLM] Biais sectoriel = LLM : Tech:-2, Semi:-2, Energie:-1, Materiaux:-1, Industrie:-1, Conso:-1, ConsoBase:+1
+[2026-12-11 10:00] [LLM] Trades momentum = LLM (1) : Thales:AVOID
+[2026-12-11 10:00] [US] The Transcript «Catalyst Watch» → secteur — | idées: —
+[2026-12-11 10:00] ══════════════════════════════════════════════
+[2026-12-11 10:00]   AGENT MACRO — 2026-12-11
+[2026-12-11 10:00] ══════════════════════════════════════════════
+[2026-12-11 10:00]   Régime marché  : BEAR
+[2026-12-11 10:00]   SPY vs EMA200  : -4.4%
+[2026-12-11 10:00]   VIX            : 26.1 (MEDIUM)
+[2026-12-11 10:00]   Max trades/j   : 1
+[2026-12-11 10:00]   Seuil net min  : 30
+[2026-12-11 10:00]   Top secteurs   : Macro, ConsoBase, REIT, Utilities, Santé, Industrie, Conso
+[2026-12-11 10:00]   Secteurs auth. : Macro, ConsoBase, REIT, Utilities, Santé, Industrie, Conso
+[2026-12-11 10:00]   Rationale      : Marché baissier (SPY -4.4% vs EMA200). Restriction aux secteurs résilients : Macro, ConsoBase, REIT, Utilities, Santé, Industrie, Conso.
+[2026-12-11 10:00] ══════════════════════════════════════════════
+[2026-12-11 10:00] [SYNC IBKR] cash = 103882 | NLV = 125971 | positions = 4
+[2026-12-11 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-11 10:00]   REGN: 1045.29
+[2026-12-11 10:00]   BIIB: 301.81
+[2026-12-11 10:00]   LMT: 614.48
+[2026-12-11 10:00]   GOOGL: 262.53
+[2026-12-11 10:00] Screener en cours...
+[2026-12-11 10:01] Scores : max=69  mediane=0  (156 tickers)
+[2026-12-11 10:01] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=69
+[2026-12-11 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Finance, ConsoBase | pénalisés: Semi, Tech, Energie, Industrie, Conso, Materiaux
+[2026-12-11 10:01] Filtre sectoriel macro : 2 → 2 candidats (secteurs auth. : Macro, ConsoBase, REIT, Utilities, Santé, Industrie, Conso)
+[2026-12-11 10:01] Filtre ETF/indices (non achetables) : 2 → 0 candidats
+[2026-12-11 10:01] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-11 10:01]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-11 10:01] Cash deployable cette semaine : 101804 EUR  (max trades/j : 1)
+[2026-12-11 10:01] Aucun signal suffisant aujourd'hui.
+[2026-12-11 10:01] ----------------------------------------
+[2026-12-11 10:01] RESUME : valeur=125970.56 EUR  investi=22153.77 EUR  cash=103881.51 EUR  expo=17.6%  positions=4
+[2026-12-11 10:01] ----------------------------------------
+[2026-12-11 10:01] [MOMENTUM] 12 position(s) ouverte(s)...
+[2026-12-11 10:01]   [MOMENTUM] AIR.PA: 200.80
+[2026-12-11 10:01]   [MOMENTUM] HO.PA: 272.80
+[2026-12-11 10:01]   [MOMENTUM] DSY.PA: 22.35
+[2026-12-11 10:01]   [MOMENTUM] ATE.PA: 89.20
+[2026-12-11 10:01]   [MOMENTUM] CS.PA: 45.99
+[2026-12-11 10:01]   [MOMENTUM] AM.PA: 354.00
+[2026-12-11 10:01]   [MOMENTUM] BN.PA: 67.46
+[2026-12-11 10:01]   [MOMENTUM] CAP.PA: 123.95
+[2026-12-11 10:01]   [MOMENTUM] OR.PA: 458.05
+[2026-12-11 10:01]   [MOMENTUM] ENGI.PA: 25.93
+[2026-12-11 10:01]   [MOMENTUM] DG.PA: 117.95
+[2026-12-11 10:01]   [MOMENTUM] EL.PA: 167.65
+[2026-12-11 10:01] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-11 10:01]   [MOMENTUM SELL] Thales (HO.PA) @ 272.80 — raison newsletter : AVOID
+[2026-12-11 10:01] [MOMENTUM] valeur=10348.13€  cash=3501.30€  positions=10  PnL=-273.29€
+[2026-12-11 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr

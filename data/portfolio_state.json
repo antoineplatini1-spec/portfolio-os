@@ -1,5 +1,5 @@
 {
-  "cash": 98056.72,
+  "cash": 103881.51,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
@@ -190,9 +190,9 @@
       "trailing_stop_price": 190.95499999999998,
       "entry_date": "2026-12-10",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 175.535,
+      "close_date": "2026-12-11",
       "entry_score": 60,
       "entry_atr": 0.0,
       "fees_out": 0.0,
@@ -267,13 +267,27 @@
       "entry_date": "2026-12-02",
       "close_date": "2026-12-09",
       "pnl_source": "ibkr_realized"
+    },
+    {
+      "ticker": "PLTR",
+      "entry_price": 190.95499999999998,
+      "close_price": 175.535,
+      "qty": 33.222954,
+      "pnl": -512.3,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-10",
+      "close_date": "2026-12-11",
+      "pnl_source": "ibkr_realized"
     }
   ],
   "last_prices": {
     "SBUX": 108.55000305175781,
-    "REGN": 1040.31494140625,
-    "BIIB": 299.29998779296875,
-    "LMT": 619.1400146484375
+    "REGN": 1045.2900390625,
+    "BIIB": 301.80999755859375,
+    "LMT": 614.47998046875,
+    "PLTR": 180.8699951171875,
+    "GOOGL": 262.5299987792969
   },
   "peak_value": 127199.03
 }

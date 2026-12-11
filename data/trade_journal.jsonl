@@ -15,3 +15,10 @@
 {"execId": "etoro-close-3653142191", "time": "2026-12-09 08:50:21", "symbol": "SBUX", "side": "SLD", "qty": 22.738486, "price": 109.0, "commission": 0.0, "realized_pnl": -53.44}
 {"execId": "etoro-close-3653142187", "time": "2026-12-09 08:50:21", "symbol": "SBUX", "side": "SLD", "qty": 14.211509, "price": 107.0, "commission": 0.0, "realized_pnl": -62.25}
 {"execId": "etoro-close-3653142190", "time": "2026-12-09 08:50:21", "symbol": "SBUX", "side": "SLD", "qty": 19.89613, "price": 106.0, "commission": 0.0, "realized_pnl": -107.04}
+{"execId": "etoro-open-3655819166", "time": "2026-12-10 15:00:51", "symbol": "PLTR", "side": "BOT", "qty": 16.611477, "price": 190.95, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3655819167", "time": "2026-12-10 15:00:51", "symbol": "PLTR", "side": "BOT", "qty": 16.611477, "price": 190.96, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3655819332", "time": "2026-12-10 15:01:02", "symbol": "GOOGL", "side": "BOT", "qty": 7.530335, "price": 280.82, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3655819333", "time": "2026-12-10 15:01:02", "symbol": "GOOGL", "side": "BOT", "qty": 7.530335, "price": 280.82, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3655819334", "time": "2026-12-10 15:01:02", "symbol": "GOOGL", "side": "BOT", "qty": 7.530335, "price": 280.83, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-close-3655819167", "time": "2026-12-11 08:25:51", "symbol": "PLTR", "side": "SLD", "qty": 16.611477, "price": 175.53, "commission": 0.0, "realized_pnl": -256.32}
+{"execId": "etoro-close-3655819166", "time": "2026-12-11 08:25:51", "symbol": "PLTR", "side": "SLD", "qty": 16.611477, "price": 175.54, "commission": 0.0, "realized_pnl": -255.98}
