@@ -25551,3 +25551,66 @@ KeyError: 'ticker'
 [2026-12-11 10:01]   [MOMENTUM SELL] Thales (HO.PA) @ 272.80 — raison newsletter : AVOID
 [2026-12-11 10:01] [MOMENTUM] valeur=10348.13€  cash=3501.30€  positions=10  PnL=-273.29€
 [2026-12-11 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-14 10:00] ============================================================
+[2026-12-14 10:00] SCAN JOURNALIER - 2026-12-14
+[2026-12-14 10:00] ============================================================
+[2026-12-14 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-14 10:00]   Date     : 2026-12-14  [imap]
+[2026-12-14 10:00]   CAC 40   : NEUTRAL
+[2026-12-14 10:00]   Valeurs  :
+[2026-12-14 10:00]     🔴 Ses (Tech) → SELL
+[2026-12-14 10:00]     ✅ Total (Energie) → BUY
+[2026-12-14 10:00]     ✅ Safran (Industrie) → BUY
+[2026-12-14 10:00]     ✅ Orange (Telecoms) → BUY
+[2026-12-14 10:00]   Macro    : tech_pressure, market_caution
+[2026-12-14 10:00]   Secteurs : Tech:-2, Energie:+1, Industrie:+1, Telecoms:+1
+[2026-12-14 10:00] ───────────────────────────────────────────────────────
+[2026-12-14 10:00] [LLM] Biais sectoriel = LLM : Telecoms:+1, Industrie:+1, Tech:-2
+[2026-12-14 10:00] [LLM] Trades momentum = LLM (2) : Safran:BUY, Orange:BUY
+[2026-12-14 10:00] [US] The Transcript «Tighter but Not Tight» → secteur — | idées: —
+[2026-12-14 10:00] ══════════════════════════════════════════════
+[2026-12-14 10:00]   AGENT MACRO — 2026-12-14
+[2026-12-14 10:00] ══════════════════════════════════════════════
+[2026-12-14 10:00]   Régime marché  : BEAR
+[2026-12-14 10:00]   SPY vs EMA200  : -3.4%
+[2026-12-14 10:00]   VIX            : 22.4 (MEDIUM)
+[2026-12-14 10:00]   Max trades/j   : 1
+[2026-12-14 10:00]   Seuil net min  : 30
+[2026-12-14 10:00]   Top secteurs   : Macro, REIT, Industrie, Conso, ConsoBase
+[2026-12-14 10:00]   Secteurs auth. : Macro, REIT, Industrie, Conso, ConsoBase
+[2026-12-14 10:00]   Rationale      : Marché baissier (SPY -3.4% vs EMA200). Restriction aux secteurs résilients : Macro, REIT, Industrie, Conso, ConsoBase.
+[2026-12-14 10:00] ══════════════════════════════════════════════
+[2026-12-14 10:00] [SYNC IBKR] cash = 103882 | NLV = 126034 | positions = 4
+[2026-12-14 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-14 10:00]   REGN: 1039.14
+[2026-12-14 10:00]   BIIB: 301.04
+[2026-12-14 10:00]   LMT: 601.33
+[2026-12-14 10:00]   GOOGL: 272.62
+[2026-12-14 10:00] Screener en cours...
+[2026-12-14 10:00] Scores : max=50  mediane=0  (156 tickers)
+[2026-12-14 10:00] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=50
+[2026-12-14 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Energie, Industrie, Telecoms | pénalisés: Tech
+[2026-12-14 10:00] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : Macro, REIT, Industrie, Conso, ConsoBase)
+[2026-12-14 10:00] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-14 10:00]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-14 10:00] Cash deployable cette semaine : 101804 EUR  (max trades/j : 1)
+[2026-12-14 10:00] Aucun signal suffisant aujourd'hui.
+[2026-12-14 10:00] ----------------------------------------
+[2026-12-14 10:00] RESUME : valeur=126033.73 EUR  investi=22153.77 EUR  cash=103881.51 EUR  expo=17.6%  positions=4
+[2026-12-14 10:00] ----------------------------------------
+[2026-12-14 10:00] [MOMENTUM] 10 position(s) ouverte(s)...
+[2026-12-14 10:00]   [MOMENTUM] AIR.PA: 200.35
+[2026-12-14 10:00]   [MOMENTUM] DSY.PA: 22.81
+[2026-12-14 10:00]   [MOMENTUM] ATE.PA: 90.90
+[2026-12-14 10:00]   [MOMENTUM] AM.PA: 354.00
+[2026-12-14 10:00]   [MOMENTUM] BN.PA: 67.36
+[2026-12-14 10:00]   [MOMENTUM] CAP.PA: 126.05
+[2026-12-14 10:00]   [MOMENTUM] OR.PA: 462.70
+[2026-12-14 10:00]   [MOMENTUM] ENGI.PA: 26.20
+[2026-12-14 10:00]   [MOMENTUM] DG.PA: 119.40
+[2026-12-14 10:00]   [MOMENTUM] EL.PA: 170.60
+[2026-12-14 10:00] [MOMENTUM] 2 signal(s) newsletter...
+[2026-12-14 10:00]   [MOMENTUM] Safran (SAF.PA) 3.135× à 319.00€ | SL=290.90 | TPs=336.30 / 363.60 | investi=1000€
+[2026-12-14 10:00]   [MOMENTUM] Orange (ORA.PA) 61.671× à 16.22€ | SL=14.81 | TPs=16.74 / 18.74 | investi=1000€
+[2026-12-14 10:00] [MOMENTUM] valeur=10273.66€  cash=1499.30€  positions=12  PnL=-347.76€
+[2026-12-14 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
