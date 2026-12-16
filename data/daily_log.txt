@@ -25681,3 +25681,63 @@ KeyError: 'ticker'
 [2026-12-15 10:00]   [MOMENTUM] Ipsen (IPN.PA) 5.679× à 176.10€ | SL=160.95 | TPs=195.00 | investi=1000€
 [2026-12-15 10:00] [MOMENTUM] valeur=10399.21€  cash=498.30€  positions=13  PnL=-222.21€
 [2026-12-15 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-16 10:00] ============================================================
+[2026-12-16 10:00] SCAN JOURNALIER - 2026-12-16
+[2026-12-16 10:00] ============================================================
+[2026-12-16 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-16 10:00]   Date     : 2026-12-16  [imap]
+[2026-12-16 10:00]   CAC 40   : NEUTRAL
+[2026-12-16 10:00]   Valeurs  :
+[2026-12-16 10:00]     🔴 Lvmh (Conso) → SELL
+[2026-12-16 10:00]   Macro    : inflation_high, tech_pressure
+[2026-12-16 10:00]   Secteurs : Conso:-1, Tech:-1
+[2026-12-16 10:00] ───────────────────────────────────────────────────────
+[2026-12-16 10:00] [LLM] Biais sectoriel = LLM : Macro:-1, Tech:-1, Conso:-1
+[2026-12-16 10:00] [LLM] Trades momentum = LLM (1) : Lvmh:HOLD
+[2026-12-16 10:00] [US] The Transcript «Tighter but Not Tight» → secteur — | idées: —
+[2026-12-16 10:00] ══════════════════════════════════════════════
+[2026-12-16 10:00]   AGENT MACRO — 2026-12-16
+[2026-12-16 10:00] ══════════════════════════════════════════════
+[2026-12-16 10:00]   Régime marché  : BEAR
+[2026-12-16 10:00]   SPY vs EMA200  : -6.0%
+[2026-12-16 10:00]   VIX            : 24.5 (MEDIUM)
+[2026-12-16 10:00]   Max trades/j   : 1
+[2026-12-16 10:00]   Seuil net min  : 30
+[2026-12-16 10:00]   Top secteurs   : Macro, REIT, Industrie, Utilities
+[2026-12-16 10:00]   Secteurs auth. : Macro, REIT, Industrie, Utilities
+[2026-12-16 10:00]   Rationale      : Marché baissier (SPY -6.0% vs EMA200). Restriction aux secteurs résilients : Macro, REIT, Industrie, Utilities.
+[2026-12-16 10:00] ══════════════════════════════════════════════
+[2026-12-16 10:00] [SYNC IBKR] cash = 115770 | NLV = 125403 | positions = 2
+[2026-12-16 10:00] 2 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-16 10:00]   REGN: 1013.83
+[2026-12-16 10:00]   BIIB: 298.90
+[2026-12-16 10:00] Screener en cours...
+[2026-12-16 10:00] Scores : max=63  mediane=0  (156 tickers)
+[2026-12-16 10:00] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=63
+[2026-12-16 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: — | pénalisés: Conso, Tech, Macro
+[2026-12-16 10:00] Filtre sectoriel macro : 1 → 1 candidats (secteurs auth. : Macro, REIT, Industrie, Utilities)
+[2026-12-16 10:00] Filtre ETF/indices (non achetables) : 1 → 0 candidats
+[2026-12-16 10:00] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-16 10:00]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-16 10:00] Cash deployable cette semaine : 113455 EUR  (max trades/j : 1)
+[2026-12-16 10:00] Aucun signal suffisant aujourd'hui.
+[2026-12-16 10:00] ----------------------------------------
+[2026-12-16 10:00] RESUME : valeur=125403.02 EUR  investi=9489.08 EUR  cash=115770.27 EUR  expo=7.7%  positions=2
+[2026-12-16 10:00] ----------------------------------------
+[2026-12-16 10:00] [MOMENTUM] 13 position(s) ouverte(s)...
+[2026-12-16 10:00]   [MOMENTUM] AIR.PA: 195.36
+[2026-12-16 10:00]   [MOMENTUM] SAF.PA: 307.30
+[2026-12-16 10:00]   [MOMENTUM] DSY.PA: 22.65
+[2026-12-16 10:00]   [MOMENTUM] ATE.PA: 91.95
+[2026-12-16 10:00]   [MOMENTUM] AM.PA: 352.40
+[2026-12-16 10:00]   [MOMENTUM] ORA.PA: 16.43
+[2026-12-16 10:00]   [MOMENTUM] BN.PA: 66.32
+[2026-12-16 10:00]   [MOMENTUM] CAP.PA: 119.95
+[2026-12-16 10:00]   [MOMENTUM] OR.PA: 455.85
+[2026-12-16 10:00]   [MOMENTUM] ENGI.PA: 25.98
+[2026-12-16 10:00]   [MOMENTUM] DG.PA: 116.40
+[2026-12-16 10:00]   [MOMENTUM] EL.PA: 159.55
+[2026-12-16 10:00]   [MOMENTUM] IPN.PA: 176.50
+[2026-12-16 10:00] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-16 10:00] [MOMENTUM] valeur=10246.82€  cash=957.25€  positions=12  PnL=-374.59€
+[2026-12-16 10:00] [EMAIL] Envoye a antoine.platini@outlook.fr

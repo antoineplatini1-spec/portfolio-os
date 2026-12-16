@@ -1,5 +1,5 @@
 {
-  "cash": 103881.51,
+  "cash": 115770.27,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
@@ -150,9 +150,9 @@
       "trailing_stop_price": 611.6635000030967,
       "entry_date": "2026-12-03",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 574.6629999938065,
+      "close_date": "2026-12-16",
       "entry_score": 55,
       "entry_atr": 15.509,
       "fees_out": 0.0,
@@ -224,9 +224,9 @@
       "trailing_stop_price": 280.8233333333333,
       "entry_date": "2026-12-10",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 263.6666666666667,
+      "close_date": "2026-12-16",
       "entry_score": 60,
       "entry_atr": 0.0,
       "fees_out": 0.0,
@@ -279,15 +279,39 @@
       "entry_date": "2026-12-10",
       "close_date": "2026-12-11",
       "pnl_source": "ibkr_realized"
+    },
+    {
+      "ticker": "LMT",
+      "entry_price": 611.6635000030967,
+      "close_price": 574.6629999938065,
+      "qty": 10.333468,
+      "pnl": -382.34,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-03",
+      "close_date": "2026-12-16",
+      "pnl_source": "ibkr_realized"
+    },
+    {
+      "ticker": "GOOGL",
+      "entry_price": 280.8233333333333,
+      "close_price": 263.6666666666667,
+      "qty": 22.591005,
+      "pnl": -387.59,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-10",
+      "close_date": "2026-12-16",
+      "pnl_source": "ibkr_realized"
     }
   ],
   "last_prices": {
     "SBUX": 108.55000305175781,
-    "REGN": 1027.3499755859375,
-    "BIIB": 295.0625,
-    "LMT": 611.3220825195312,
+    "REGN": 1013.8300170898438,
+    "BIIB": 298.9049987792969,
+    "LMT": 588.219970703125,
     "PLTR": 180.8699951171875,
-    "GOOGL": 267.2900085449219
+    "GOOGL": 262.57000732421875
   },
   "peak_value": 127199.03
 }
