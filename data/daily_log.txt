@@ -25741,3 +25741,62 @@ KeyError: 'ticker'
 [2026-12-16 10:00] [MOMENTUM] 1 signal(s) newsletter...
 [2026-12-16 10:00] [MOMENTUM] valeur=10246.82€  cash=957.25€  positions=12  PnL=-374.59€
 [2026-12-16 10:00] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-17 10:00] ============================================================
+[2026-12-17 10:00] SCAN JOURNALIER - 2026-12-17
+[2026-12-17 10:00] ============================================================
+[2026-12-17 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-17 10:00]   Date     : 2026-12-17  [imap]
+[2026-12-17 10:00]   CAC 40   : NEUTRAL
+[2026-12-17 10:00]   Valeurs  :
+[2026-12-17 10:00]     ✅ Dassault Aviation (Industrie) → BUY
+[2026-12-17 10:00]     ✅ Safran (Industrie) → BUY
+[2026-12-17 10:00]   Macro    : oil_bullish, market_bullish
+[2026-12-17 10:00]   Secteurs : Industrie:+2, Energie:+2
+[2026-12-17 10:00] ───────────────────────────────────────────────────────
+[2026-12-17 10:00] [LLM] Biais sectoriel = LLM : Energie:+1, Industrie:+2
+[2026-12-17 10:00] [LLM] Trades momentum = LLM (1) : Dassault Aviation:BUY
+[2026-12-17 10:00] [US] The Transcript «Tighter but Not Tight» → secteur — | idées: —
+[2026-12-17 10:00] ══════════════════════════════════════════════
+[2026-12-17 10:00]   AGENT MACRO — 2026-12-17
+[2026-12-17 10:00] ══════════════════════════════════════════════
+[2026-12-17 10:00]   Régime marché  : BEAR
+[2026-12-17 10:00]   SPY vs EMA200  : -3.0%
+[2026-12-17 10:00]   VIX            : 21.6 (MEDIUM)
+[2026-12-17 10:00]   Max trades/j   : 1
+[2026-12-17 10:00]   Seuil net min  : 30
+[2026-12-17 10:00]   Top secteurs   : REIT, Macro, Industrie
+[2026-12-17 10:00]   Secteurs auth. : REIT, Macro, Industrie
+[2026-12-17 10:00]   Rationale      : Marché baissier (SPY -3.0% vs EMA200). Restriction aux secteurs résilients : REIT, Macro, Industrie.
+[2026-12-17 10:00] ══════════════════════════════════════════════
+[2026-12-17 10:00] [SYNC IBKR] cash = 115770 | NLV = 125467 | positions = 2
+[2026-12-17 10:00] 2 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-17 10:00]   REGN: 1029.52
+[2026-12-17 10:00]   BIIB: 298.46
+[2026-12-17 10:00] Screener en cours...
+[2026-12-17 10:01] Scores : max=56  mediane=0  (156 tickers)
+[2026-12-17 10:01] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=56
+[2026-12-17 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Industrie, Energie | pénalisés: —
+[2026-12-17 10:01] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : REIT, Macro, Industrie)
+[2026-12-17 10:01] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-17 10:01]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-17 10:01] Cash deployable cette semaine : 113455 EUR  (max trades/j : 1)
+[2026-12-17 10:01] Aucun signal suffisant aujourd'hui.
+[2026-12-17 10:01] ----------------------------------------
+[2026-12-17 10:01] RESUME : valeur=125467.44 EUR  investi=9489.08 EUR  cash=115770.27 EUR  expo=7.7%  positions=2
+[2026-12-17 10:01] ----------------------------------------
+[2026-12-17 10:01] [MOMENTUM] 12 position(s) ouverte(s)...
+[2026-12-17 10:01]   [MOMENTUM] AIR.PA: 194.90
+[2026-12-17 10:01]   [MOMENTUM] SAF.PA: 308.20
+[2026-12-17 10:01]   [MOMENTUM] DSY.PA: 22.83
+[2026-12-17 10:01]   [MOMENTUM] ATE.PA: 94.65
+[2026-12-17 10:01]   [MOMENTUM] AM.PA: 345.80
+[2026-12-17 10:01]   [MOMENTUM] ORA.PA: 16.62
+[2026-12-17 10:01]   [MOMENTUM] BN.PA: 65.82
+[2026-12-17 10:01]   [MOMENTUM] OR.PA: 445.65
+[2026-12-17 10:01]   [MOMENTUM] ENGI.PA: 25.85
+[2026-12-17 10:01]   [MOMENTUM] DG.PA: 116.00
+[2026-12-17 10:01]   [MOMENTUM] EL.PA: 157.95
+[2026-12-17 10:01]   [MOMENTUM] IPN.PA: 174.10
+[2026-12-17 10:01] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-17 10:01] [MOMENTUM] valeur=10244.41€  cash=1807.82€  positions=10  PnL=-377.01€
+[2026-12-17 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
