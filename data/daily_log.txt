@@ -25859,3 +25859,83 @@ KeyError: 'ticker'
 [2026-12-18 10:01]   [MOMENTUM SKIP] STM.PA: données vides
 [2026-12-18 10:01] [MOMENTUM] valeur=10346.19€  cash=2538.27€  positions=10  PnL=-275.22€
 [2026-12-18 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-21 10:00] ============================================================
+[2026-12-21 10:00] SCAN JOURNALIER - 2026-12-21
+[2026-12-21 10:00] ============================================================
+[2026-12-21 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-21 10:00]   Date     : 2026-12-21  [imap]
+[2026-12-21 10:00]   CAC 40   : NEUTRAL
+[2026-12-21 10:00]   Valeurs  :
+[2026-12-21 10:00]     ✅ Axa (Finance) → BUY
+[2026-12-21 10:00]   Secteurs : Finance:+1
+[2026-12-21 10:00] ───────────────────────────────────────────────────────
+[2026-12-21 10:00] [LLM] Biais sectoriel = LLM : Finance:+2
+[2026-12-21 10:00] [LLM] Trades momentum : LLM sans résultat → algo (regex)
+[2026-12-21 10:00] [US] The Transcript «Housing Doldrums» → secteur {'Semi': 1, 'Energie': 1, 'Industrie': 1, 'REIT': -1, 'Macro': -1} | idées: —
+[2026-12-21 10:00] ══════════════════════════════════════════════
+[2026-12-21 10:00]   AGENT MACRO — 2026-12-21
+[2026-12-21 10:00] ══════════════════════════════════════════════
+[2026-12-21 10:00]   Régime marché  : NEUTRAL
+[2026-12-21 10:00]   SPY vs EMA200  : -0.2%
+[2026-12-21 10:00]   VIX            : 17.6 (LOW)
+[2026-12-21 10:00]   Max trades/j   : 2
+[2026-12-21 10:00]   Seuil net min  : 20
+[2026-12-21 10:00]   Top secteurs   : Semi, Tech
+[2026-12-21 10:00]   Secteurs auth. : TOUS (régime favorable)
+[2026-12-21 10:00]   Rationale      : Marché incertain (SPY -0.2% vs EMA200). Sélectivité accrue (2 trades/j max, net ≥ 20).
+[2026-12-21 10:00] ══════════════════════════════════════════════
+[2026-12-21 10:00] [SYNC IBKR] cash = 115770 | NLV = 125524 | positions = 2
+[2026-12-21 10:00] 2 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-21 10:00]   REGN: 1033.76
+[2026-12-21 10:00]   BIIB: 300.65
+[2026-12-21 10:00] Screener en cours...
+[2026-12-21 10:00] Scores : max=64  mediane=0  (156 tickers)
+[2026-12-21 10:00] Contexte marche : NEUTRAL | seuil=50 | max_trades=2 | score_max=64
+[2026-12-21 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Finance, Semi, Energie, Industrie | pénalisés: REIT, Macro
+[2026-12-21 10:00] 1 candidats pre-filtres (score>=50, R>=1.2)
+[2026-12-21 10:00]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-21 10:00] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-21 10:00] [NEWSLETTER US] 2 instrument(s) US recommandé(s)
+[2026-12-21 10:01]   [NEWSLETTER US] Achat NEWSLETTER 8.5320 META @ 735.59 SL 676.61 (SL plafonné -8%) TP 741.88, 755.07, 777.42, 793.02 [bracket IBKR]
+[2026-12-21 10:01]   [NEWSLETTER US] Achat NEWSLETTER 7.9876 MU @ 785.71 SL 722.84 (SL plafonné -8%) TP 927.00, 986.00 [bracket IBKR]
+[2026-12-21 10:01] Cash deployable cette semaine : 101154 EUR  (max trades/j : 2)
+[2026-12-21 10:01] ────────────────────────────────────────────────────
+[2026-12-21 10:01]   DÉBAT : TSLA
+[2026-12-21 10:01] ────────────────────────────────────────────────────
+[2026-12-21 10:01]   🟢 BULL [conviction=93 → effectif=87 (−6 annulés)] → ACHETER
+[2026-12-21 10:01]      • Score haussier fort (79/100)
+[2026-12-21 10:01]      • R-ratio solide (2.9×) — risque/récompense favorable
+[2026-12-21 10:01]      • Prix au-dessus EMA200 (381.67) — tendance long terme haussière
+[2026-12-21 10:01]      • RSI bas (39) — zone d'accumulation
+[2026-12-21 10:01]      • Croisement MACD haussier — signal d'achat
+[2026-12-21 10:01] 
+[2026-12-21 10:01]   🔴 BEAR [concern=46] → PRUDENCE
+[2026-12-21 10:01]      • SPY sous EMA200 — marché baissier structurel
+[2026-12-21 10:01]      • Score baissier modéré (30 pts)
+[2026-12-21 10:01]      • Régime de marché incertain
+[2026-12-21 10:01]      • ↩ 'EMA50' annulé : Soutien EMA50 fragile quand le prix est déjà sous EMA200 — résistance structurelle plus haute
+[2026-12-21 10:01]      • Volume faible (0.2× moyenne)
+[2026-12-21 10:01] 
+[2026-12-21 10:01]   🚫 ARBITRE → VETO  (net=-999)
+[2026-12-21 10:01]      Règle non-négociable : SPY sous EMA200 — marché baissier structurel
+[2026-12-21 10:01] ────────────────────────────────────────────────────
+[2026-12-21 10:01] 1 debat(s) mene(s) → 0 achat(s) effectue(s).
+[2026-12-21 10:01] Aucune nouvelle position ouverte.
+[2026-12-21 10:01] ----------------------------------------
+[2026-12-21 10:01] RESUME : valeur=125523.96 EUR  investi=22041.04 EUR  cash=103218.30 EUR  expo=17.8%  positions=4
+[2026-12-21 10:01] ----------------------------------------
+[2026-12-21 10:01] [MOMENTUM] 10 position(s) ouverte(s)...
+[2026-12-21 10:01]   [MOMENTUM] AIR.PA: 206.40
+[2026-12-21 10:01]   [MOMENTUM] SAF.PA: 322.00
+[2026-12-21 10:01]   [MOMENTUM] DSY.PA: 23.67
+[2026-12-21 10:01]   [MOMENTUM] ATE.PA: 97.50
+[2026-12-21 10:01]   [MOMENTUM] AM.PA: 362.40
+[2026-12-21 10:01]   [MOMENTUM] ORA.PA: 16.72
+[2026-12-21 10:01]   [MOMENTUM] ENGI.PA: 25.82
+[2026-12-21 10:01]   [MOMENTUM] DG.PA: 113.55
+[2026-12-21 10:01]   [MOMENTUM] EL.PA: 155.85
+[2026-12-21 10:01]   [MOMENTUM] IPN.PA: 172.80
+[2026-12-21 10:01] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-21 10:01]   [MOMENTUM SKIP] Axa: aucun TP extrait de la newsletter
+[2026-12-21 10:01] [MOMENTUM] valeur=10387.40€  cash=2538.27€  positions=10  PnL=-234.02€
+[2026-12-21 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr

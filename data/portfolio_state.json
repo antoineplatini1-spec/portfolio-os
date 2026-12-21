@@ -1,10 +1,10 @@
 {
-  "cash": 115770.27,
+  "cash": 103218.3,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
-  "weekly_deployed": 12688.17050852,
-  "week_start": "2026-12-07",
+  "weekly_deployed": 12551.96526473,
+  "week_start": "2026-12-21",
   "positions": {
     "SBUX": {
       "ticker": "SBUX",
@@ -253,6 +253,86 @@
         }
       ],
       "partial_fills": []
+    },
+    "META": {
+      "ticker": "META",
+      "entry_price": 735.5875000000001,
+      "qty_total": 8.531964,
+      "qty_remaining": 8.531964,
+      "sl": 676.6140112304688,
+      "trailing_stop": false,
+      "trailing_stop_price": 735.5875000000001,
+      "entry_date": "2026-12-21",
+      "fees_in": 0.0,
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
+      "entry_score": 60,
+      "entry_atr": 0.0,
+      "fees_out": 0.0,
+      "bracket_oca": "et_META_1797865270",
+      "adopted": false,
+      "tp_levels": [
+        {
+          "price": 741.88,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 755.07,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 777.42,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 793.02,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        }
+      ],
+      "partial_fills": []
+    },
+    "MU": {
+      "ticker": "MU",
+      "entry_price": 785.71,
+      "qty_total": 7.987628,
+      "qty_remaining": 7.987628,
+      "sl": 722.8440673828126,
+      "trailing_stop": false,
+      "trailing_stop_price": 785.71,
+      "entry_date": "2026-12-21",
+      "fees_in": 0.0,
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
+      "entry_score": 60,
+      "entry_atr": 0.0,
+      "fees_out": 0.0,
+      "bracket_oca": "et_MU_1797865281",
+      "adopted": false,
+      "tp_levels": [
+        {
+          "price": 927.0,
+          "sell_pct": 0.5,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 986.0,
+          "sell_pct": 0.5,
+          "hit": false,
+          "hit_date": ""
+        }
+      ],
+      "partial_fills": []
     }
   },
   "history": [
@@ -307,8 +387,8 @@
   ],
   "last_prices": {
     "SBUX": 108.55000305175781,
-    "REGN": 1022.1799926757812,
-    "BIIB": 300.0950012207031,
+    "REGN": 1033.760009765625,
+    "BIIB": 300.6499938964844,
     "LMT": 588.219970703125,
     "PLTR": 180.8699951171875,
     "GOOGL": 262.57000732421875
