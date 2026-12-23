@@ -26016,3 +26016,63 @@ KeyError: 'ticker'
 [2026-12-22 10:00] [MOMENTUM] Newsletter fraîche mais aucun signal exploitable.
 [2026-12-22 10:00] [MOMENTUM] valeur=10460.28€  cash=2538.27€  positions=10  PnL=-161.14€
 [2026-12-22 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-23 10:00] ============================================================
+[2026-12-23 10:00] SCAN JOURNALIER - 2026-12-23
+[2026-12-23 10:00] ============================================================
+[2026-12-23 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-23 10:00]   Date     : 2026-12-23  [imap]
+[2026-12-23 10:00]   CAC 40   : BEARISH
+[2026-12-23 10:00]   Valeurs  :
+[2026-12-23 10:00]     ✅ Aperam (Materiaux) → BUY
+[2026-12-23 10:00]   Macro    : market_caution
+[2026-12-23 10:00]   Secteurs : Materiaux:+1
+[2026-12-23 10:00] ───────────────────────────────────────────────────────
+[2026-12-23 10:00] [LLM] Biais sectoriel = LLM : Materiaux:+2, Industrie:+1, Finance:+1
+[2026-12-23 10:00] [LLM] Trades momentum = LLM (1) : Aperam:BUY
+[2026-12-23 10:00] [US] The Transcript «Housing Doldrums» → secteur {'Tech': 2, 'Energie': 2, 'Industrie': 2, 'REIT': -1, 'Finance': 1} | idées: —
+[2026-12-23 10:00] ══════════════════════════════════════════════
+[2026-12-23 10:00]   AGENT MACRO — 2026-12-23
+[2026-12-23 10:00] ══════════════════════════════════════════════
+[2026-12-23 10:00]   Régime marché  : BEAR
+[2026-12-23 10:00]   SPY vs EMA200  : -0.1%
+[2026-12-23 10:00]   VIX            : 16.8 (LOW)
+[2026-12-23 10:00]   Max trades/j   : 1
+[2026-12-23 10:00]   Seuil net min  : 30
+[2026-12-23 10:00]   Top secteurs   : Energie, Industrie, Tech
+[2026-12-23 10:00]   Secteurs auth. : Energie, Industrie, Tech
+[2026-12-23 10:00]   Rationale      : Marché baissier (SPY -0.1% vs EMA200). Restriction aux secteurs résilients : Energie, Industrie, Tech.
+[2026-12-23 10:00] ══════════════════════════════════════════════
+[2026-12-23 10:00] [SYNC IBKR] cash = 103212 | NLV = 125420 | positions = 4
+[2026-12-23 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-23 10:00]   REGN: 1041.86
+[2026-12-23 10:00]   BIIB: 299.98
+[2026-12-23 10:00]   META: 732.16
+[2026-12-23 10:00]   MU: 774.79
+[2026-12-23 10:00] Screener en cours...
+[2026-12-23 10:01] Scores : max=53  mediane=0  (156 tickers)
+[2026-12-23 10:01] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=53
+[2026-12-23 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Materiaux, Industrie, Finance, Tech, Energie | pénalisés: REIT
+[2026-12-23 10:01] Filtre sectoriel macro : 0 → 0 candidats (secteurs auth. : Energie, Industrie, Tech)
+[2026-12-23 10:01] 0 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-23 10:01]   [SEC 8-K] MU (2026-12-17) ⚠MATÉRIEL : Résultats financiers, États financiers & annexes
+[2026-12-23 10:01] [LLM news] MU: neutral 0.30 — Publication SEC 8-K - Résultats financiers et états financiers
+[2026-12-23 10:01] Cash deployable cette semaine : 101148 EUR  (max trades/j : 1)
+[2026-12-23 10:01] Aucun signal suffisant aujourd'hui.
+[2026-12-23 10:01] ----------------------------------------
+[2026-12-23 10:01] RESUME : valeur=125419.99 EUR  investi=22041.04 EUR  cash=103212.30 EUR  expo=17.7%  positions=4
+[2026-12-23 10:01] ----------------------------------------
+[2026-12-23 10:01] [MOMENTUM] 10 position(s) ouverte(s)...
+[2026-12-23 10:01]   [MOMENTUM] AIR.PA: 210.90
+[2026-12-23 10:01]   [MOMENTUM] SAF.PA: 330.10
+[2026-12-23 10:01]   [MOMENTUM] DSY.PA: 23.60
+[2026-12-23 10:01]   [MOMENTUM] ATE.PA: 98.45
+[2026-12-23 10:01]   [MOMENTUM] AM.PA: 370.60
+[2026-12-23 10:01]   [MOMENTUM] ORA.PA: 17.30
+[2026-12-23 10:01]   [MOMENTUM] ENGI.PA: 26.55
+[2026-12-23 10:01]   [MOMENTUM] DG.PA: 116.05
+[2026-12-23 10:01]   [MOMENTUM] EL.PA: 158.60
+[2026-12-23 10:01]   [MOMENTUM] IPN.PA: 179.40
+[2026-12-23 10:01] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-23 10:01]   [MOMENTUM] Aperam (APAM.AS) 28.852× à 34.66€ | SL=32.24 | TPs=36.42 / 42.24 | investi=1000€
+[2026-12-23 10:01] [MOMENTUM] valeur=10551.68€  cash=1537.27€  positions=11  PnL=-69.74€
+[2026-12-23 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
