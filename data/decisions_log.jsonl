@@ -126,3 +126,4 @@
 {"ts": "2026-12-02T15:01:38.833930+00:00", "ticker": "REGN", "features": {"momentum": 61.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 61.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 61.0}
 {"ts": "2026-12-03T15:01:48.603824+00:00", "ticker": "BIIB", "features": {"momentum": 67.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 67.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 67.0}
 {"ts": "2026-12-03T15:01:58.811266+00:00", "ticker": "LMT", "features": {"momentum": 55.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 55.0, "sector": 0.0, "news": 0.0, "conviction": 0.0}, "total": 55.0}
+{"ts": "2026-12-24T15:01:18.604919+00:00", "ticker": "PANW", "features": {"momentum": 84.0, "sector": 2.0, "news": 0.0, "conviction": 0.0}, "contrib": {"momentum": 84.0, "sector": 6.0, "news": 0.0, "conviction": 0.0}, "total": 90.0}

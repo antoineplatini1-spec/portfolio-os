@@ -26076,3 +26076,85 @@ KeyError: 'ticker'
 [2026-12-23 10:01]   [MOMENTUM] Aperam (APAM.AS) 28.852× à 34.66€ | SL=32.24 | TPs=36.42 / 42.24 | investi=1000€
 [2026-12-23 10:01] [MOMENTUM] valeur=10551.68€  cash=1537.27€  positions=11  PnL=-69.74€
 [2026-12-23 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-24 10:00] ============================================================
+[2026-12-24 10:00] SCAN JOURNALIER - 2026-12-24
+[2026-12-24 10:00] ============================================================
+[2026-12-24 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-24 10:00]   Date     : 2026-12-24  [imap]
+[2026-12-24 10:00]   CAC 40   : BEARISH
+[2026-12-24 10:00]   Valeurs  :
+[2026-12-24 10:00]     ✅ Aperam (Materiaux) → BUY
+[2026-12-24 10:00]   Macro    : market_caution
+[2026-12-24 10:00]   Secteurs : Materiaux:+1
+[2026-12-24 10:00] ───────────────────────────────────────────────────────
+[2026-12-24 10:00] [LLM] Biais sectoriel = LLM : Materiaux:+1, Industrie:+1, Macro:-1
+[2026-12-24 10:00] [LLM] Trades momentum = LLM (1) : Aperam:BUY
+[2026-12-24 10:00] [US] The Transcript «Housing Doldrums» → secteur {'Tech': 2, 'Energie': 2, 'Industrie': 2, 'REIT': -1} | idées: —
+[2026-12-24 10:00] ══════════════════════════════════════════════
+[2026-12-24 10:00]   AGENT MACRO — 2026-12-24
+[2026-12-24 10:00] ══════════════════════════════════════════════
+[2026-12-24 10:00]   Régime marché  : BEAR
+[2026-12-24 10:00]   SPY vs EMA200  : +1.0%
+[2026-12-24 10:00]   VIX            : 15.3 (LOW)
+[2026-12-24 10:00]   Max trades/j   : 1
+[2026-12-24 10:00]   Seuil net min  : 30
+[2026-12-24 10:00]   Top secteurs   : Tech, Semi, Industrie
+[2026-12-24 10:00]   Secteurs auth. : Tech, Semi, Industrie
+[2026-12-24 10:00]   Rationale      : Marché baissier (SPY +1.0% vs EMA200). Restriction aux secteurs résilients : Tech, Semi, Industrie.
+[2026-12-24 10:00] ══════════════════════════════════════════════
+[2026-12-24 10:00] [SYNC IBKR] cash = 104795 | NLV = 125581 | positions = 4
+[2026-12-24 10:00] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-24 10:00]   REGN: 1048.39
+[2026-12-24 10:00]   BIIB: 302.08
+[2026-12-24 10:00]   META: 739.24
+[2026-12-24 10:00]   MU: 777.33
+[2026-12-24 10:00] Screener en cours...
+[2026-12-24 10:00] Scores : max=84  mediane=16  (156 tickers)
+[2026-12-24 10:00] Contexte marche : BEAR | seuil=60 | max_trades=1 | score_max=84
+[2026-12-24 10:00] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Materiaux, Industrie, Tech, Energie | pénalisés: Macro, REIT
+[2026-12-24 10:00] Filtre sectoriel macro : 18 → 11 candidats (secteurs auth. : Tech, Semi, Industrie)
+[2026-12-24 10:00] 11 candidats pre-filtres (score>=60, R>=1.2)
+[2026-12-24 10:00]   [SEC 8-K] CRWD (2026-12-23) ⚠MATÉRIEL : Départ / nomination d'un dirigeant, États financiers & annexes
+[2026-12-24 10:00]   [SEC 8-K] MU (2026-12-17) ⚠MATÉRIEL : Résultats financiers, États financiers & annexes
+[2026-12-24 10:01] [LLM news] CRWD: neutral 0.30 — Changement de dirigeant (8-K)
+[2026-12-24 10:01] [LLM news] MU: neutral 0.40 — Publication des résultats financiers (8-K)
+[2026-12-24 10:01] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-24 10:01] Cash deployable cette semaine : 102699 EUR  (max trades/j : 1)
+[2026-12-24 10:01] ────────────────────────────────────────────────────
+[2026-12-24 10:01]   DÉBAT : PANW
+[2026-12-24 10:01] ────────────────────────────────────────────────────
+[2026-12-24 10:01]   🟢 BULL [conviction=85 → effectif=70 (−15 annulés)] → ACHETER
+[2026-12-24 10:01]      • Score haussier fort (86/100)
+[2026-12-24 10:01]      • R-ratio solide (2.8×) — risque/récompense favorable
+[2026-12-24 10:01]      • Prix au-dessus EMA200 (354.98) — tendance long terme haussière
+[2026-12-24 10:01]      • Momentum 10j fort (+14.4%) — tendance confirmée
+[2026-12-24 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-24 10:01] 
+[2026-12-24 10:01]   🔴 BEAR [concern=30] → PRUDENCE
+[2026-12-24 10:01]      • Marché en régime baissier (SPY sous EMA200) — timing défavorable
+[2026-12-24 10:01]      • ↩ 'RSI survendu' annulé : RSI survendu en régime baissier = piège technique — le downtrend efface souvent ce signal
+[2026-12-24 10:01]      • Volume faible (0.1× moyenne)
+[2026-12-24 10:01] 
+[2026-12-24 10:01]   ✅ ARBITRE → ACHETER  (net=+52)
+[2026-12-24 10:01]      Arguments haussiers l'emportent clairement (conviction=70, concern=30, net=+52)
+[2026-12-24 10:01] ────────────────────────────────────────────────────
+[2026-12-24 10:01]   [ACHAT] PANW score=84 bull=85 bear=30 prix=502.50 investi=10046EUR SL=462.30 TP1=535.95
+[2026-12-24 10:01] 1 debat(s) mene(s) → 1 achat(s) effectue(s).
+[2026-12-24 10:01] ----------------------------------------
+[2026-12-24 10:01] RESUME : valeur=125580.79 EUR  investi=30518.02 EUR  cash=94749.00 EUR  expo=24.6%  positions=5
+[2026-12-24 10:01] ----------------------------------------
+[2026-12-24 10:01] [MOMENTUM] 11 position(s) ouverte(s)...
+[2026-12-24 10:01]   [MOMENTUM] AIR.PA: 210.20
+[2026-12-24 10:01]   [MOMENTUM] SAF.PA: 331.20
+[2026-12-24 10:01]   [MOMENTUM] DSY.PA: 23.47
+[2026-12-24 10:01]   [MOMENTUM] ATE.PA: 97.75
+[2026-12-24 10:01]   [MOMENTUM] AM.PA: 371.40
+[2026-12-24 10:01]   [MOMENTUM] ORA.PA: 17.25
+[2026-12-24 10:01]   [MOMENTUM] ENGI.PA: 26.61
+[2026-12-24 10:01]   [MOMENTUM] DG.PA: 116.60
+[2026-12-24 10:01]   [MOMENTUM] EL.PA: 158.75
+[2026-12-24 10:01]   [MOMENTUM] IPN.PA: 178.40
+[2026-12-24 10:01]   [MOMENTUM] APAM.AS: 34.66
+[2026-12-24 10:01] [MOMENTUM] 1 signal(s) newsletter...
+[2026-12-24 10:01] [MOMENTUM] valeur=10540.75€  cash=1537.27€  positions=11  PnL=-80.67€
+[2026-12-24 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
