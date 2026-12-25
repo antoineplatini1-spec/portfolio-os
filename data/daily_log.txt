@@ -26158,3 +26158,4 @@ KeyError: 'ticker'
 [2026-12-24 10:01] [MOMENTUM] 1 signal(s) newsletter...
 [2026-12-24 10:01] [MOMENTUM] valeur=10540.75€  cash=1537.27€  positions=11  PnL=-80.67€
 [2026-12-24 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-25 10:00] Marché US fermé (jour férié US, Friday 25 Dec 2026) - pas de trading.
