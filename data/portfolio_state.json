@@ -1,10 +1,10 @@
 {
-  "cash": 94746.0,
+  "cash": 88038.02,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
-  "weekly_deployed": 22597.94535976,
-  "week_start": "2026-12-21",
+  "weekly_deployed": 12478.62883404,
+  "week_start": "2026-12-28",
   "positions": {
     "SBUX": {
       "ticker": "SBUX",
@@ -317,9 +317,9 @@
       "trailing_stop_price": 785.71,
       "entry_date": "2026-12-21",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 722.6999999999999,
+      "close_date": "2026-12-28",
       "entry_score": 60,
       "entry_atr": 0.0,
       "fees_out": 0.0,
@@ -380,6 +380,86 @@
         }
       ],
       "partial_fills": []
+    },
+    "WD": {
+      "ticker": "WD",
+      "entry_price": 48.92500000058902,
+      "qty_total": 127.330345,
+      "qty_remaining": 127.330345,
+      "sl": 46.142999999999994,
+      "trailing_stop": false,
+      "trailing_stop_price": 48.92500000058902,
+      "entry_date": "2026-12-28",
+      "fees_in": 0.0,
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
+      "entry_score": 70,
+      "entry_atr": 1.4185,
+      "fees_out": 0.0,
+      "bracket_oca": "et_WD_1798470096",
+      "adopted": false,
+      "tp_levels": [
+        {
+          "price": 51.107749999999996,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 53.235499999999995,
+          "sell_pct": 0.35,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 56.0725,
+          "sell_pct": 0.4,
+          "hit": false,
+          "hit_date": ""
+        }
+      ],
+      "partial_fills": []
+    },
+    "RBLX": {
+      "ticker": "RBLX",
+      "entry_price": 77.89349999680897,
+      "qty_total": 80.224816,
+      "qty_remaining": 80.224816,
+      "sl": 71.55300000000001,
+      "trailing_stop": false,
+      "trailing_stop_price": 77.89349999680897,
+      "entry_date": "2026-12-28",
+      "fees_in": 0.0,
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
+      "entry_score": 70,
+      "entry_atr": 3.4491,
+      "fees_out": 0.0,
+      "bracket_oca": "et_RBLX_1798470107",
+      "adopted": false,
+      "tp_levels": [
+        {
+          "price": 82.94865,
+          "sell_pct": 0.25,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 88.12230000000001,
+          "sell_pct": 0.35,
+          "hit": false,
+          "hit_date": ""
+        },
+        {
+          "price": 95.0205,
+          "sell_pct": 0.4,
+          "hit": false,
+          "hit_date": ""
+        }
+      ],
+      "partial_fills": []
     }
   },
   "history": [
@@ -430,18 +510,30 @@
       "entry_date": "2026-12-10",
       "close_date": "2026-12-16",
       "pnl_source": "ibkr_realized"
+    },
+    {
+      "ticker": "MU",
+      "entry_price": 785.71,
+      "close_price": 722.6999999999999,
+      "qty": 7.987628,
+      "pnl": -503.3,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-21",
+      "close_date": "2026-12-28",
+      "pnl_source": "ibkr_realized"
     }
   ],
   "last_prices": {
     "SBUX": 108.55000305175781,
-    "REGN": 1049.510009765625,
-    "BIIB": 304.42999267578125,
+    "REGN": 1050.3900146484375,
+    "BIIB": 304.54998779296875,
     "LMT": 588.219970703125,
     "PLTR": 180.8699951171875,
     "GOOGL": 262.57000732421875,
-    "META": 736.8900146484375,
+    "META": 729.219970703125,
     "MU": 760.1900024414062,
-    "PANW": 500.95001220703125
+    "PANW": 498.82501220703125
   },
   "peak_value": 127199.03
 }

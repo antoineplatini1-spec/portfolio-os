@@ -1,5 +1,5 @@
 {
-  "cash": 1537.2727089384252,
+  "cash": 536.2727086979797,
   "initial_cash": 10000.0,
   "start_date": "2026-07-09",
   "positions": {
@@ -760,7 +760,7 @@
       "qty_remaining": 6.540697674418604,
       "sl": 80.4,
       "trailing_stop": true,
-      "trailing_stop_price": 93.52749710083008,
+      "trailing_stop_price": 93.76499710083007,
       "entry_date": "2026-12-02",
       "fees_in": 0.0,
       "status": "partial",
@@ -941,7 +941,7 @@
       "qty_remaining": 0.8821453965567686,
       "sl": 260.6,
       "trailing_stop": true,
-      "trailing_stop_price": 352.82999420166016,
+      "trailing_stop_price": 353.4,
       "entry_date": "2026-09-14",
       "fees_in": 0.0,
       "status": "partial",
@@ -1211,17 +1211,17 @@
     },
     "OR.PA": {
       "ticker": "OR.PA",
-      "entry_price": 383.7833938903808,
-      "qty_total": 2.6082420863835325,
-      "qty_remaining": 2.6082420863835325,
-      "sl": 364.75,
-      "trailing_stop": true,
-      "trailing_stop_price": 445.74001159667966,
-      "entry_date": "2026-10-12",
+      "entry_price": 456.3558938903808,
+      "qty_total": 2.1934635081988128,
+      "qty_remaining": 2.1934635081988128,
+      "sl": 423.9869943237304,
+      "trailing_stop": false,
+      "trailing_stop_price": 456.3558938903808,
+      "entry_date": "2026-12-28",
       "fees_in": 0.0,
-      "status": "closed",
-      "close_price": 445.2043439025879,
-      "close_date": "2026-12-17",
+      "status": "open",
+      "close_price": 0.0,
+      "close_date": "",
       "entry_score": 0,
       "entry_atr": 0.0,
       "fees_out": 0.0,
@@ -1229,32 +1229,13 @@
       "adopted": false,
       "tp_levels": [
         {
-          "price": 394.0,
-          "sell_pct": 0.5,
-          "hit": true,
-          "hit_date": "2026-10-15"
-        },
-        {
-          "price": 405.8,
-          "sell_pct": 0.5,
-          "hit": true,
-          "hit_date": "2026-12-02"
+          "price": 469.55,
+          "sell_pct": 1.0,
+          "hit": false,
+          "hit_date": ""
         }
       ],
-      "partial_fills": [
-        {
-          "date": "2026-10-15",
-          "qty": 1.3041210431917662,
-          "price": 404.1954060974121,
-          "reason": "TP1"
-        },
-        {
-          "date": "2026-12-02",
-          "qty": 0.6520605215958831,
-          "price": 453.4460939025879,
-          "reason": "TP2"
-        }
-      ]
+      "partial_fills": []
     },
     "ENGI.PA": {
       "ticker": "ENGI.PA",
@@ -1263,7 +1244,7 @@
       "qty_remaining": 19.05850987395541,
       "sl": 21.19,
       "trailing_stop": true,
-      "trailing_stop_price": 25.307999420166013,
+      "trailing_stop_price": 25.39349956512451,
       "entry_date": "2026-10-15",
       "fees_in": 0.0,
       "status": "partial",
@@ -1826,36 +1807,36 @@
     "SCR.PA": 32.939998626708984,
     "BIM.PA": 70.55000305175781,
     "AI.PA": 192.6999969482422,
-    "AIR.PA": 210.1999969482422,
+    "AIR.PA": 209.9499969482422,
     "LR.PA": 141.5500030517578,
     "PUB.PA": 97.0199966430664,
     "ML.PA": 33.880001068115234,
     "HO.PA": 272.79998779296875,
     "URW.PA": 96.31999969482422,
-    "SAF.PA": 331.20001220703125,
+    "SAF.PA": 330.6000061035156,
     "KER.PA": 264.8500061035156,
     "EN.PA": 43.209999084472656,
     "RNO.PA": 28.309999465942383,
     "RI.PA": 64.05999755859375,
-    "DSY.PA": 23.469999313354492,
+    "DSY.PA": 23.489999771118164,
     "SOI.PA": 136.6999969482422,
     "NEX.PA": 119.5,
-    "ATE.PA": 97.75,
+    "ATE.PA": 98.69999694824219,
     "CS.PA": 45.9900016784668,
     "ERF.PA": 72.9000015258789,
     "TTE.PA": 78.27999877929688,
-    "AM.PA": 371.3999938964844,
-    "ORA.PA": 17.2549991607666,
+    "AM.PA": 372.0,
+    "ORA.PA": 17.225000381469727,
     "BN.PA": 65.81999969482422,
     "FR.PA": 13.359999656677246,
     "TEP.PA": 65.04000091552734,
     "CAP.PA": 119.94999694824219,
     "OR.PA": 445.6499938964844,
-    "ENGI.PA": 26.610000610351562,
+    "ENGI.PA": 26.729999542236328,
     "SPIE.PA": 47.900001525878906,
-    "DG.PA": 116.5999984741211,
-    "EL.PA": 158.75,
-    "IPN.PA": 178.39999389648438,
-    "APAM.AS": 34.65999984741211
+    "DG.PA": 116.6500015258789,
+    "EL.PA": 157.60000610351562,
+    "IPN.PA": 177.89999389648438,
+    "APAM.AS": 34.08000183105469
   }
 }

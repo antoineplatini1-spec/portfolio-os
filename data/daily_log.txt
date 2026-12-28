@@ -26159,3 +26159,105 @@ KeyError: 'ticker'
 [2026-12-24 10:01] [MOMENTUM] valeur=10540.75€  cash=1537.27€  positions=11  PnL=-80.67€
 [2026-12-24 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
 [2026-12-25 10:00] Marché US fermé (jour férié US, Friday 25 Dec 2026) - pas de trading.
+[2026-12-28 10:00] ============================================================
+[2026-12-28 10:00] SCAN JOURNALIER - 2026-12-28
+[2026-12-28 10:00] ============================================================
+[2026-12-28 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-28 10:00]   Date     : 2026-12-28  [imap]
+[2026-12-28 10:00]   CAC 40   : NEUTRAL
+[2026-12-28 10:00]   Valeurs  :
+[2026-12-28 10:00]     ✅ Medincell (Santé) → BUY
+[2026-12-28 10:00]   Macro    : market_caution
+[2026-12-28 10:00]   Secteurs : Santé:+1
+[2026-12-28 10:00] ───────────────────────────────────────────────────────
+[2026-12-28 10:00] [LLM] Biais sectoriel = LLM : Semi:-2, Tech:+1, Santé:+1, ConsoBase:+1
+[2026-12-28 10:00] [LLM] Trades momentum = LLM (2) : Medincell:BUY, L'Oréal:BUY
+[2026-12-28 10:00] [US] The Transcript «Winding Down 2026» → secteur {'Macro': 1, 'Finance': 1, 'Conso': -1} | idées: BAC, EVR, KBH, WD, THO, WGO, CCL, AENT
+[2026-12-28 10:01] ══════════════════════════════════════════════
+[2026-12-28 10:01]   AGENT MACRO — 2026-12-28
+[2026-12-28 10:01] ══════════════════════════════════════════════
+[2026-12-28 10:01]   Régime marché  : NEUTRAL
+[2026-12-28 10:01]   SPY vs EMA200  : +0.5%
+[2026-12-28 10:01]   VIX            : 17.0 (LOW)
+[2026-12-28 10:01]   Max trades/j   : 2
+[2026-12-28 10:01]   Seuil net min  : 20
+[2026-12-28 10:01]   Top secteurs   : Tech
+[2026-12-28 10:01]   Secteurs auth. : TOUS (régime favorable)
+[2026-12-28 10:01]   Rationale      : Marché incertain (SPY +0.5% vs EMA200). Sélectivité accrue (2 trades/j max, net ≥ 20).
+[2026-12-28 10:01] ══════════════════════════════════════════════
+[2026-12-28 10:01] [SYNC IBKR] cash = 100517 | NLV = 125038 | positions = 4
+[2026-12-28 10:01] 4 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-28 10:01]   REGN: 1050.39
+[2026-12-28 10:01]   BIIB: 304.55
+[2026-12-28 10:01]   META: 729.22
+[2026-12-28 10:01]   PANW: 498.83
+[2026-12-28 10:01] Screener en cours...
+[2026-12-28 10:01] [US] Univers screener enrichi de 8 idée(s) newsletters US : BAC, EVR, KBH, WD, THO, WGO, CCL, AENT
+[2026-12-28 10:01] Scores : max=78  mediane=0  (161 tickers)
+[2026-12-28 10:01] Contexte marche : NEUTRAL | seuil=50 | max_trades=2 | score_max=78
+[2026-12-28 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Santé, Tech, ConsoBase, Macro, Finance | pénalisés: Semi, Conso
+[2026-12-28 10:01] Filtre ETF/indices (non achetables) : 15 → 13 candidats
+[2026-12-28 10:01] 13 candidats pre-filtres (score>=50, R>=1.2)
+[2026-12-28 10:01]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-28 10:01] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-28 10:01] Cash deployable cette semaine : 98506 EUR  (max trades/j : 2)
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   DÉBAT : WD
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   🟢 BULL [conviction=72] → ACHETER
+[2026-12-28 10:01]      • Score haussier fort (76/100)
+[2026-12-28 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-28 10:01]      • Prix au-dessus EMA200 (44.00) — tendance long terme haussière
+[2026-12-28 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-28 10:01]      • Prix au-dessus EMA50 — soutien technique actif
+[2026-12-28 10:01] 
+[2026-12-28 10:01]   🔴 BEAR [concern=21] → OK
+[2026-12-28 10:01]      • RSI suracheté (72)
+[2026-12-28 10:01]      • Régime de marché incertain
+[2026-12-28 10:01]      • Volume faible (0.0× moyenne)
+[2026-12-28 10:01] 
+[2026-12-28 10:01]   ✅ ARBITRE → ACHETER  (net=+59)
+[2026-12-28 10:01]      Arguments haussiers l'emportent clairement (conviction=72, concern=21, net=+59)
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   [ACHAT] WD score=70 bull=72 bear=21 prix=48.98 investi=6230EUR SL=46.14 TP1=51.11
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   DÉBAT : RBLX
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   🟢 BULL [conviction=77] → ACHETER
+[2026-12-28 10:01]      • Score haussier fort (76/100)
+[2026-12-28 10:01]      • R-ratio solide (2.8×) — risque/récompense favorable
+[2026-12-28 10:01]      • Prix au-dessus EMA200 (53.27) — tendance long terme haussière
+[2026-12-28 10:01]      • Momentum 10j fort (+8.7%) — tendance confirmée
+[2026-12-28 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-28 10:01] 
+[2026-12-28 10:01]   🔴 BEAR [concern=31] → PRUDENCE
+[2026-12-28 10:01]      • Secteur Tech déjà exposé (2 positions) — diversification limitée
+[2026-12-28 10:01]      • RSI suracheté (76)
+[2026-12-28 10:01]      • Régime de marché incertain
+[2026-12-28 10:01]      • Volume faible (0.1× moyenne)
+[2026-12-28 10:01] 
+[2026-12-28 10:01]   ✅ ARBITRE → ACHETER  (net=+58)
+[2026-12-28 10:01]      Arguments haussiers l'emportent clairement (conviction=77, concern=31, net=+58)
+[2026-12-28 10:01] ────────────────────────────────────────────────────
+[2026-12-28 10:01]   [ACHAT] RBLX score=70 bull=77 bear=31 prix=77.78 investi=6249EUR SL=71.55 TP1=82.95
+[2026-12-28 10:01] 2 debat(s) mene(s) → 2 achat(s) effectue(s).
+[2026-12-28 10:01] ----------------------------------------
+[2026-12-28 10:01] RESUME : valeur=125038.45 EUR  investi=36720.69 EUR  cash=88038.02 EUR  expo=29.6%  positions=6
+[2026-12-28 10:01] ----------------------------------------
+[2026-12-28 10:01] [MOMENTUM] 11 position(s) ouverte(s)...
+[2026-12-28 10:01]   [MOMENTUM] AIR.PA: 209.95
+[2026-12-28 10:01]   [MOMENTUM] SAF.PA: 330.60
+[2026-12-28 10:01]   [MOMENTUM] DSY.PA: 23.49
+[2026-12-28 10:01]   [MOMENTUM] ATE.PA: 98.70
+[2026-12-28 10:01]   [MOMENTUM] AM.PA: 372.00
+[2026-12-28 10:01]   [MOMENTUM] ORA.PA: 17.23
+[2026-12-28 10:01]   [MOMENTUM] ENGI.PA: 26.73
+[2026-12-28 10:01]   [MOMENTUM] DG.PA: 116.65
+[2026-12-28 10:01]   [MOMENTUM] EL.PA: 157.60
+[2026-12-28 10:01]   [MOMENTUM] IPN.PA: 177.90
+[2026-12-28 10:01]   [MOMENTUM] APAM.AS: 34.08
+[2026-12-28 10:01] [MOMENTUM] 2 signal(s) newsletter...
+[2026-12-28 10:01]   [MOMENTUM SKIP] MEDIC.PA: données vides
+[2026-12-28 10:01]   [MOMENTUM] L'Oréal (OR.PA) 2.193× à 455.90€ | SL=423.99 | TPs=469.55 | investi=1000€
+[2026-12-28 10:01] [MOMENTUM] valeur=10497.30€  cash=536.27€  positions=12  PnL=-124.12€
+[2026-12-28 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
