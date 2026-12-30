@@ -26359,3 +26359,110 @@ KeyError: 'ticker'
 [2026-12-29 10:01]   Cash insuffisant (536€ < 1000€)
 [2026-12-29 10:01] [MOMENTUM] valeur=10505.34€  cash=536.27€  positions=12  PnL=-116.08€
 [2026-12-29 10:02] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2026-12-30 10:00] ============================================================
+[2026-12-30 10:00] SCAN JOURNALIER - 2026-12-30
+[2026-12-30 10:00] ============================================================
+[2026-12-30 10:00] ── NEWSLETTER MOMENTUM ────────────────────────────────
+[2026-12-30 10:00]   Date     : 2026-12-30  [imap]
+[2026-12-30 10:00]   CAC 40   : NEUTRAL
+[2026-12-30 10:00]   Valeurs  :
+[2026-12-30 10:00]     ✅ Schneider (Industrie) → BUY
+[2026-12-30 10:00]     ✅ Airbus (Industrie) → BUY
+[2026-12-30 10:00]     ✅ Safran (Industrie) → BUY
+[2026-12-30 10:00]   Macro    : market_caution
+[2026-12-30 10:00]   Secteurs : Industrie:+3
+[2026-12-30 10:00] ───────────────────────────────────────────────────────
+[2026-12-30 10:00] [LLM] Biais sectoriel = LLM : Industrie:+2
+[2026-12-30 10:00] [LLM] Trades momentum = LLM (2) : Ses:BUY, Gtt:BUY
+[2026-12-30 10:00] [US] The Transcript «Winding Down 2026» → secteur {'Finance': 2, 'REIT': -2, 'Conso': -1} | idées: EVR, MC, WD, KBH, THO, WGO, CCL, AENT
+[2026-12-30 10:00] ══════════════════════════════════════════════
+[2026-12-30 10:00]   AGENT MACRO — 2026-12-30
+[2026-12-30 10:00] ══════════════════════════════════════════════
+[2026-12-30 10:00]   Régime marché  : NEUTRAL
+[2026-12-30 10:00]   SPY vs EMA200  : +0.6%
+[2026-12-30 10:00]   VIX            : 15.5 (LOW)
+[2026-12-30 10:00]   Max trades/j   : 2
+[2026-12-30 10:00]   Seuil net min  : 20
+[2026-12-30 10:00]   Secteurs auth. : TOUS (régime favorable)
+[2026-12-30 10:00]   Rationale      : Marché incertain (SPY +0.6% vs EMA200). Sélectivité accrue (2 trades/j max, net ≥ 20).
+[2026-12-30 10:00] ══════════════════════════════════════════════
+[2026-12-30 10:00] [SYNC IBKR] cash = 75516 | NLV = 125682 | positions = 8
+[2026-12-30 10:00] 8 position(s) ouverte(s) - mise a jour des prix...
+[2026-12-30 10:00]   REGN: 1050.40
+[2026-12-30 10:00]   BIIB: 306.90
+[2026-12-30 10:00]   META: 713.18
+[2026-12-30 10:00]   PANW: 531.94
+[2026-12-30 10:00]   WD: 49.54
+[2026-12-30 10:00]   RBLX: 78.76
+[2026-12-30 10:00]   CMCSA: 27.40
+[2026-12-30 10:00]   DIS: 135.46
+[2026-12-30 10:00] Screener en cours...
+[2026-12-30 10:00] [US] Univers screener enrichi de 8 idée(s) newsletters US : EVR, MC, WD, KBH, THO, WGO, CCL, AENT
+[2026-12-30 10:01] Scores : max=74  mediane=6  (162 tickers)
+[2026-12-30 10:01] Contexte marche : NEUTRAL | seuil=50 | max_trades=2 | score_max=74
+[2026-12-30 10:01] Bonus sectoriel appliqué (±3pts/unité) — favorisés: Industrie, Finance | pénalisés: REIT, Conso
+[2026-12-30 10:01] Filtre ETF/indices (non achetables) : 19 → 17 candidats
+[2026-12-30 10:01] 17 candidats pre-filtres (score>=50, R>=1.2)
+[2026-12-30 10:01]   [SEC 8-K] aucun dépôt 8-K récent sur les tickers suivis
+[2026-12-30 10:01] Score décision unifié (momentum+secteur+news+conviction) → candidats reclassés
+[2026-12-30 10:01] Cash deployable cette semaine : 74006 EUR  (max trades/j : 2)
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   DÉBAT : ZS
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   🟢 BULL [conviction=72] → ACHETER
+[2026-12-30 10:01]      • Score haussier fort (71/100)
+[2026-12-30 10:01]      • R-ratio solide (2.8×) — risque/récompense favorable
+[2026-12-30 10:01]      • Prix au-dessus EMA200 (197.07) — tendance long terme haussière
+[2026-12-30 10:01]      • Momentum 10j fort (+20.0%) — tendance confirmée
+[2026-12-30 10:01]      • Prix au-dessus EMA50 — soutien technique actif
+[2026-12-30 10:01] 
+[2026-12-30 10:01]   🔴 BEAR [concern=39] → PRUDENCE
+[2026-12-30 10:01]      • Secteur Tech très concentré (3 positions) — risque sectoriel
+[2026-12-30 10:01]      • RSI suracheté (71)
+[2026-12-30 10:01]      • Régime de marché incertain
+[2026-12-30 10:01]      • Volume faible (0.2× moyenne)
+[2026-12-30 10:01] 
+[2026-12-30 10:01]   ✅ ARBITRE → ACHETER  (net=+49)
+[2026-12-30 10:01]      Arguments haussiers l'emportent clairement (conviction=72, concern=39, net=+49)
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   [ACHAT] ZS score=65 bull=72 bear=39 prix=310.11 investi=6283EUR SL=285.30 TP1=331.16
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   DÉBAT : NOC
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   🟢 BULL [conviction=65] → ACHETER
+[2026-12-30 10:01]      • R-ratio solide (2.5×) — risque/récompense favorable
+[2026-12-30 10:01]      • Prix au-dessus EMA200 (531.39) — tendance long terme haussière
+[2026-12-30 10:01]      • Score haussier correct (61/100)
+[2026-12-30 10:01]      • CMF fort — flux acheteur dominant
+[2026-12-30 10:01]      • Prix au-dessus EMA50 — soutien technique actif
+[2026-12-30 10:01] 
+[2026-12-30 10:01]   🔴 BEAR [concern=13] → OK
+[2026-12-30 10:01]      • Régime de marché incertain
+[2026-12-30 10:01]      • Volume faible (0.0× moyenne)
+[2026-12-30 10:01] 
+[2026-12-30 10:01]   ✅ ARBITRE → ACHETER  (net=+57)
+[2026-12-30 10:01]      Arguments haussiers l'emportent clairement (conviction=65, concern=13, net=+57)
+[2026-12-30 10:01] ────────────────────────────────────────────────────
+[2026-12-30 10:01]   [ACHAT] NOC score=59 bull=65 bear=13 prix=586.64 investi=6284EUR SL=561.19 TP1=605.73
+[2026-12-30 10:01] 2 debat(s) mene(s) → 2 achat(s) effectue(s).
+[2026-12-30 10:01] ----------------------------------------
+[2026-12-30 10:01] RESUME : valeur=125681.64 EUR  investi=61797.73 EUR  cash=62948.96 EUR  expo=50.0%  positions=10
+[2026-12-30 10:01] ----------------------------------------
+[2026-12-30 10:01] [MOMENTUM] 12 position(s) ouverte(s)...
+[2026-12-30 10:01]   [MOMENTUM] AIR.PA: 209.05
+[2026-12-30 10:01]   [MOMENTUM] SAF.PA: 329.80
+[2026-12-30 10:01]   [MOMENTUM] DSY.PA: 23.95
+[2026-12-30 10:01]   [MOMENTUM] ATE.PA: 100.50
+[2026-12-30 10:01]   [MOMENTUM] AM.PA: 370.20
+[2026-12-30 10:01]   [MOMENTUM] ORA.PA: 17.30
+[2026-12-30 10:01]   [MOMENTUM] OR.PA: 453.30
+[2026-12-30 10:01]   [MOMENTUM] ENGI.PA: 26.53
+[2026-12-30 10:01]   [MOMENTUM] DG.PA: 116.55
+[2026-12-30 10:01]   [MOMENTUM] EL.PA: 157.45
+[2026-12-30 10:01]   [MOMENTUM] IPN.PA: 177.00
+[2026-12-30 10:01]   [MOMENTUM] APAM.AS: 34.46
+[2026-12-30 10:01] [MOMENTUM] 2 signal(s) newsletter...
+[2026-12-30 10:01]   Cash insuffisant (700€ < 1000€)
+[2026-12-30 10:01]   Cash insuffisant (700€ < 1000€)
+[2026-12-30 10:01] [MOMENTUM] valeur=10539.54€  cash=700.44€  positions=12  PnL=-81.88€
+[2026-12-30 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr

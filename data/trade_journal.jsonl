@@ -46,3 +46,9 @@
 {"execId": "etoro-open-3661095489", "time": "2026-12-28 15:01:26", "symbol": "WD", "side": "BOT", "qty": 31.832586, "price": 48.7, "commission": 0.0, "realized_pnl": null}
 {"execId": "etoro-open-3661095490", "time": "2026-12-28 15:01:26", "symbol": "WD", "side": "BOT", "qty": 50.932179, "price": 49.0, "commission": 0.0, "realized_pnl": null}
 {"execId": "etoro-open-3661095491", "time": "2026-12-28 15:01:26", "symbol": "WD", "side": "BOT", "qty": 44.56558, "price": 49.0, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585196", "time": "2026-12-29 15:01:32", "symbol": "DIS", "side": "BOT", "qty": 16.15181, "price": 135.62, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585197", "time": "2026-12-29 15:01:32", "symbol": "DIS", "side": "BOT", "qty": 11.536975, "price": 135.61, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585198", "time": "2026-12-29 15:01:32", "symbol": "DIS", "side": "BOT", "qty": 18.45919, "price": 135.61, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585169", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 56.859011, "price": 27.49, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585170", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 79.602834, "price": 27.48, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661585171", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 90.974563, "price": 27.49, "commission": 0.0, "realized_pnl": null}
