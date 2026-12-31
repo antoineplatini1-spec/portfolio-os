@@ -1,5 +1,5 @@
 {
-  "cash": 62948.96,
+  "cash": 71711.35,
   "initial_cash": 126655.88,
   "reserve_cash": 0.0,
   "start_date": "2026-12-02",
@@ -345,13 +345,13 @@
       "ticker": "PANW",
       "entry_price": 502.78550000130116,
       "qty_total": 19.980648000000002,
-      "qty_remaining": 19.980648000000002,
+      "qty_remaining": 14.985481,
       "sl": 462.3,
       "trailing_stop": false,
       "trailing_stop_price": 502.78550000130116,
       "entry_date": "2026-12-24",
       "fees_in": 0.0,
-      "status": "open",
+      "status": "partial",
       "close_price": 0.0,
       "close_date": "",
       "entry_score": 84,
@@ -363,8 +363,8 @@
         {
           "price": 535.9539,
           "sell_pct": 0.25,
-          "hit": false,
-          "hit_date": ""
+          "hit": true,
+          "hit_date": "2026-12-31"
         },
         {
           "price": 569.4078,
@@ -379,7 +379,14 @@
           "hit_date": ""
         }
       ],
-      "partial_fills": []
+      "partial_fills": [
+        {
+          "date": "2026-12-31",
+          "qty": 4.995167000000002,
+          "price": 539.0,
+          "reason": "TP"
+        }
+      ]
     },
     "WD": {
       "ticker": "WD",
@@ -511,9 +518,9 @@
       "trailing_stop_price": 135.613500004063,
       "entry_date": "2026-12-29",
       "fees_in": 0.0,
-      "status": "open",
-      "close_price": 0.0,
-      "close_date": "",
+      "status": "closed",
+      "close_price": 131.74999878109494,
+      "close_date": "2026-12-30",
       "entry_score": 69,
       "entry_atr": 2.5029,
       "fees_out": 0.0,
@@ -682,22 +689,36 @@
       "entry_date": "2026-12-21",
       "close_date": "2026-12-28",
       "pnl_source": "ibkr_realized"
+    },
+    {
+      "ticker": "DIS",
+      "entry_price": 135.613500004063,
+      "close_price": 131.74999878109494,
+      "qty": 46.147975,
+      "pnl": -178.29,
+      "fees_total": 0.0,
+      "close_reason": "BRACKET",
+      "entry_date": "2026-12-29",
+      "close_date": "2026-12-30",
+      "pnl_source": "ibkr_realized"
     }
   ],
   "last_prices": {
     "SBUX": 108.55000305175781,
-    "REGN": 1050.4000244140625,
-    "BIIB": 306.9049987792969,
+    "REGN": 1036.3900146484375,
+    "BIIB": 303.0,
     "LMT": 588.219970703125,
     "PLTR": 180.8699951171875,
     "GOOGL": 262.57000732421875,
-    "META": 713.1799926757812,
+    "META": 700.27001953125,
     "MU": 760.1900024414062,
-    "PANW": 531.940673828125,
-    "WD": 49.540000915527344,
-    "RBLX": 78.76000213623047,
-    "CMCSA": 27.399999618530273,
-    "DIS": 135.46499633789062
+    "PANW": 528.39501953125,
+    "WD": 47.025001525878906,
+    "RBLX": 79.37000274658203,
+    "CMCSA": 27.274999618530273,
+    "DIS": 134.85000610351562,
+    "ZS": 309.3800048828125,
+    "NOC": 585.280029296875
   },
   "peak_value": 127199.03
 }

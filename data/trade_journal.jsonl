@@ -52,3 +52,13 @@
 {"execId": "etoro-open-3661585169", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 56.859011, "price": 27.49, "commission": 0.0, "realized_pnl": null}
 {"execId": "etoro-open-3661585170", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 79.602834, "price": 27.48, "commission": 0.0, "realized_pnl": null}
 {"execId": "etoro-open-3661585171", "time": "2026-12-29 15:01:21", "symbol": "CMCSA", "side": "BOT", "qty": 90.974563, "price": 27.49, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661908117", "time": "2026-12-30 15:01:33", "symbol": "NOC", "side": "BOT", "qty": 2.675716, "price": 587.12, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661908118", "time": "2026-12-30 15:01:33", "symbol": "NOC", "side": "BOT", "qty": 3.746006, "price": 587.11, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661908119", "time": "2026-12-30 15:01:33", "symbol": "NOC", "side": "BOT", "qty": 4.281142, "price": 587.13, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661907125", "time": "2026-12-30 15:01:23", "symbol": "ZS", "side": "BOT", "qty": 5.068951, "price": 309.91, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661907126", "time": "2026-12-30 15:01:23", "symbol": "ZS", "side": "BOT", "qty": 7.096537, "price": 309.89, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-open-3661907127", "time": "2026-12-30 15:01:23", "symbol": "ZS", "side": "BOT", "qty": 8.110315, "price": 309.9, "commission": 0.0, "realized_pnl": null}
+{"execId": "etoro-close-3661585197", "time": "2026-12-30 21:00:15", "symbol": "DIS", "side": "SLD", "qty": 11.536975, "price": 134.0, "commission": 0.0, "realized_pnl": -18.57}
+{"execId": "etoro-close-3661585198", "time": "2026-12-30 21:00:15", "symbol": "DIS", "side": "SLD", "qty": 18.45919, "price": 131.0, "commission": 0.0, "realized_pnl": -85.1}
+{"execId": "etoro-close-3661585196", "time": "2026-12-30 21:00:15", "symbol": "DIS", "side": "SLD", "qty": 16.15181, "price": 131.0, "commission": 0.0, "realized_pnl": -74.62}
+{"execId": "etoro-close-3660852836", "time": "2026-12-31 08:24:28", "symbol": "PANW", "side": "SLD", "qty": 4.995167, "price": 539.0, "commission": 0.0, "realized_pnl": 180.97}
