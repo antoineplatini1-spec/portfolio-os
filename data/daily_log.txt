@@ -26535,3 +26535,4 @@ KeyError: 'ticker'
 [2026-12-31 10:01]   Cash insuffisant (700€ < 1000€)
 [2026-12-31 10:01] [MOMENTUM] valeur=10507.28€  cash=700.44€  positions=12  PnL=-114.14€
 [2026-12-31 10:01] [EMAIL] Envoye a antoine.platini@outlook.fr
+[2027-01-01 10:00] Marché US fermé (jour férié US, Friday 01 Jan 2027) - pas de trading.
